@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:39:45.211993Z",
+  "generated_at": "2026-11-29T17:12:31.591066Z",
   "minimum_discount_percent": 35,
   "evidence_policy": "official_retailer_price_pair_only",
   "deals": [],
@@ -18,12 +18,12 @@
     {
       "source": "DealNews Latest",
       "status": "ok",
-      "items": 48
+      "items": 49
     },
     {
       "source": "DealNews Editors",
       "status": "ok",
-      "items": 48
+      "items": 49
     },
     {
       "source": "TechBargains",

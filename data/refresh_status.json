@@ -50,27 +50,27 @@
     {
       "source": "Slickdeals Frontpage",
       "status": "ok",
-      "items": 6
+      "items": 7
     },
     {
       "source": "Slickdeals Popular",
       "status": "ok",
-      "items": 24
+      "items": 23
     },
     {
       "source": "DealNews Latest",
       "status": "ok",
-      "items": 47
+      "items": 49
     },
     {
       "source": "DealNews Editors",
       "status": "ok",
-      "items": 47
+      "items": 50
     },
     {
       "source": "TechBargains",
       "status": "ok",
-      "items": 150
+      "items": 149
     },
     {
       "source": "cDeals",

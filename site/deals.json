@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:41:38.420379Z",
+  "generated_at": "2026-11-30T19:13:05.148322Z",
   "minimum_discount_percent": 35,
   "evidence_policy": "official_retailer_price_pair_only",
   "deals": [],
@@ -8,27 +8,27 @@
     {
       "source": "Slickdeals Frontpage",
       "status": "ok",
-      "items": 6
+      "items": 7
     },
     {
       "source": "Slickdeals Popular",
       "status": "ok",
-      "items": 24
+      "items": 23
     },
     {
       "source": "DealNews Latest",
       "status": "ok",
-      "items": 47
+      "items": 49
     },
     {
       "source": "DealNews Editors",
       "status": "ok",
-      "items": 47
+      "items": 50
     },
     {
       "source": "TechBargains",
       "status": "ok",
-      "items": 150
+      "items": 149
     },
     {
       "source": "cDeals",

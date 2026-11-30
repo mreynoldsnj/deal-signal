@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-11-30T05:18:03.170149Z",
-  "count": 285,
+  "generated_at": "2026-11-30T05:41:20.038929Z",
+  "count": 288,
   "candidates": [
+    {
+      "id": "1203898842ac132b",
+      "title": "6-Qt Hamilton Beach Slow Cooker $15.30",
+      "source": "Slickdeals Frontpage",
+      "url": "https://slickdeals.net/f/20438514-6-qt-hamilton-beach-slow-cooker-15-30?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "details": "Amazon [amazon.com] has *Hamilton Beach 6-Qt Slow Cooker (33665G)* on sale for $17.99 - $2.70 off (automatically applied at checkout) = *$15.29*. Shipping is free w/ Prime or on orders $35+. ...",
+      "status": "needs_official_retailer_price_pair"
+    },
     {
       "id": "c9bd13d9a00a8c70",
       "title": "5W Glocusent Clip-On LED Reading Lamp w/ Remote (2 Colors) $10",
@@ -80,6 +88,70 @@
       "source": "Slickdeals Frontpage",
       "url": "https://slickdeals.net/f/20436996-frost-buddy-universal-xl-can-cooler-various-colors-14-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "details": "Amazon [amazon.com] has *Frost Buddy Universal XL Can Cooler (Royal)* for *$14.49*. Shipping is free w/ Prime or on orders $35+. This item is sold by Frost Buddy [amazon.com] and Fulfilled by...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "265fbdf54576e8c2",
+      "title": "lowes member:DEWALT TOUGH GRIP Screwdriver Bit Set 110 -Piece | DWAF110SETTG",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20404281-lowes-member-dewalt-tough-grip-screwdriver-bit-set-110-piece-dwaf110settg?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Additional 5 off for Lowe's members https://www.lowes.com/pd/DEWALT-T...5015379691",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "386b3c96b9d53bbf",
+      "title": "$329.99: Z GRILLS 572-Sq. in Bronze Pellet Grills | ZPG-6002B at Lowe's, Free Shipping",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20426076-329-99-z-grills-572-sq-in-bronze-pellet-grills-zpg-6002b-at-lowe-s-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Lowe's has Z GRILLS ZPG-6002B 572-Sq. in Bronze Pellet Grills for $329.99. Shipping is free. https://www.lowes.com/pd/Z-GRILLS...5005329867",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "d03e256c32eb5390",
+      "title": "Kobalt 3-Pack Mini Rapid Aluminum 3-Blade Retractable Utility Knife $4.98 + Free Store Pickup at Lowe's or Free Shipping on $35+",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20439294-kobalt-3-pack-mini-rapid-aluminum-3-blade-retractable-utility-knife-4-98-free-store-pickup-at-lowe-s-or-free-shipping-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Lowe's [lowes.com] has *Kobalt 3-Pack Mini Rapid Aluminum 3-Blade Retractable Utility Knife* on sale for *$4.98*. Select *free store pickup* where available, otherwise shipping is free on orders $35+...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "2faf651a656aa217",
+      "title": "CRAFTSMAN 16-Gallon 6 HP Wet/Dry Shop Vacuum w/ Accessories $59.98 + Free Shipping",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20438676-craftsman-16-gallon-6-hp-wet-dry-shop-vacuum-w-accessories-59-98-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Lowe's [lowes.com] has *CRAFTSMAN 16-Gallon 6 HP Wet/Dry Shop Vacuum w/ Accessories *on sale for *$59.98*. *Shipping is free.* *Compiled From Merchant's Product Page:*[LIST][*]*Specs:* * Model:...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "674de86cf2936565",
+      "title": "CyberPowerPC Gaming PC, AMD Ryzen 7 9800X3D, AMD Radeon RX 9070 GRE 12GB, 32GB DDR5, 2TB SSD $1599 @Walmart",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20439261-cyberpowerpc-gaming-pc-amd-ryzen-7-9800x3d-amd-radeon-rx-9070-gre-12gb-32gb-ddr5-2tb-ssd-1599-walmart?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "CyberPowerPC Gaming PC, AMD Ryzen 7 9800X3D, AMD Radeon RX 9070 GRE 12GB, 32GB DDR5, 2TB SSD, SLC8900WST https://www.walmart.com/ip/CyberP...hbdg=L1800",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "e7afef652923349f",
+      "title": "Lenovo Idea Tab Plus Tablet: 12.1\" 1600p, MediaTek 6400, 8GB RAM, 128GB Storage with Pen and Case + Free S&H $229.99",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20438853-lenovo-idea-tab-plus-tablet-12-1-1600p-mediatek-6400-8gb-ram-128gb-storage-with-pen-and-case-free-s-h-229-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Amazon [amazon.com] has Lenovo Idea Tab Plus Tablet with Pen and Case (ZAG70917US) on sale for $229.99 . Free S&H *Details*: * 12.1\" 2560x1600 90Hz IPS Touchscreen Display, 800 nits (Peak)/600...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "99b9432845dc8cbc",
+      "title": "14\" Apple MacBook Pro Laptop: M6 Chip, 24GB RAM & 1TB SSD w/ 96w (Space Black) $1799 + Free Shipping",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20439171-14-apple-macbook-pro-laptop-m6-chip-24gb-ram-1tb-ssd-w-96w-space-black-1799-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "B&H Photo Video [bhphotovideo.com] has *Apple 14\" MacBook Pro w/ M6 12-Core Chip, 24GB RAM & 1TB SSD w/ 96W Power Adapter (Space Black)* on sale for *$1799*. *Shipping is free.*",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "7ad19356d6ad4c3f",
+      "title": "10' 240W Ainope USB-C to USB-C Fast Charging Cable w/ USB-A Adapter & 90 Deg Right Angle Connector (Grey) $5.99 + Free Shipping w/ Prime or on $35+",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20439081-10-240w-ainope-usb-c-to-usb-c-fast-charging-cable-w-usb-a-adapter-90-deg-right-angle-connector-grey-5-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Ainope us via Amazon [amazon.com] has *10' 240W Ainope USB-C to USB-C Fast Charging Cable w/ USB-A Adapter & 90 Deg Right Angle Connector (Grey)* on sale for $9.48 - $3.49 off when you apply promo...",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -219,70 +291,6 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "cdd03fc2d45e1f9b",
-      "title": "$30 AMAZON OCTOPATH TRAVELER 0 Nintendo Switch / Switch 2, PS5, or Xbox Series X",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20438832-30-amazon-octopath-traveler-0-nintendo-switch-switch-2-ps5-or-xbox-series-x?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "https://www.amazon.com/dp/B0FKNKJSM8?lv",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "bfd44615095b3732",
-      "title": "msi Pro MP165 E6 Ultra Slim & Light Portable Monitor,15.6\" FHD IPS 1080p, USB Type-C, HDMI, Built-in Speakers, PC, Mac, PS5, PS4, Xbox, Mobile $64.99 @Amazon",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20436978-msi-pro-mp165-e6-ultra-slim-light-portable-monitor-15-6-fhd-ips-1080p-usb-type-c-hdmi-built-in-speakers-pc-mac-ps5-ps4-xbox-mobile-64-99-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "msi Pro MP165 E6 Ultra Slim & Light Portable Monitor,15.6\" FHD IPS 1080p, USB Type-C, HDMI, Built-in... [amazon.com] $64.99 msi Pro MP161E6T Portable Monitor, 15.6\" FHD IPS 1080p, 10-Point...",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "63fc1879e808b0e2",
-      "title": "$10 Walmart Avia Men's Activate Lace-Up Sneakers Sizes 8-13 Blue, Black or Silver",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20437818-10-walmart-avia-men-s-activate-lace-up-sneakers-sizes-8-13-blue-black-or-silver?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "https://www.walmart.com/ip/seort/19625802800",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "0926406c5e165cb3",
-      "title": "Refurb Very-Good: Acer Swift Go 16 AI 16\" OLED Intel Core Ultra 7 355 32GB 1TB Win11 WUXGA $829.49",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20434173-refurb-very-good-acer-swift-go-16-ai-16-oled-intel-core-ultra-7-355-32gb-1tb-win11-wuxga-829-49?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Price after coupon *CYBERFINDS20 Free shipping & 1-year warranty* https://www.ebay.com/itm/278032232284",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "7de75e965c002a79",
-      "title": "$699.99 HP OmniBook X Flip 2-in-1 16\" 2K OLED Touchscreen Laptop AMD Ryzen AI 5 430 16GB RAM 512GB SSD Backlit Keyboard $699.98",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20437566-699-99-hp-omnibook-x-flip-2-in-1-16-2k-oled-touchscreen-laptop-amd-ryzen-ai-5-430-16gb-ram-512gb-ssd-backlit-keyboard-699-98?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "https://www.bestbuy.com/product/h...JJGWKYZY3J",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "5aca9c26370693b1",
-      "title": "Flashpoint - XPLOR 600 PRO II TTL R2 600ws 2.4GHz Battery-Powered All-In-One Outdoor Flash, Bundle with, 48\" EZ Lock Octa $699",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20436984-flashpoint-xplor-600-pro-ii-ttl-r2-600ws-2-4ghz-battery-powered-all-in-one-outdoor-flash-bundle-with-48-ez-lock-octa-699?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Hi everyone, I just found this deal; I think it must be a price mistake (and I've been tracking prices for a while). The XPLOR 600 PRO II is selling alone for $799 on sale right now, but somehow...",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "1ea121b9dfec02c7",
-      "title": "Yubico - YubiKey 5C NFC - Two-Factor authentication (2FA) Security Key, Connect via USB-C or NFC, FIDO Certified OnePack - Black",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20436171-yubico-yubikey-5c-nfc-two-factor-authentication-2fa-security-key-connect-via-usb-c-or-nfc-fido-certified-onepack-black?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Cyber Monday deal, Expires 11/30 https://www.bestbuy.com/product/y...CLXCPZHZHV",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "ac9fa471c434e58a",
-      "title": "Aqara G400 Select 2K Wi-Fi Video Doorbell w/ 165° Head-to-Toe View & Hardwired Power (Black) $74.99 + Free Shipping",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20438115-aqara-g400-select-2k-wi-fi-video-doorbell-w-165-head-to-toe-view-hardwired-power-black-74-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "*Best Buy* [bestbuy.com] has *Aqara G400 Select 2K Wi-Fi Video Doorbell w/ 165° Head-to-Toe View & Hardwired Power (Black)* on sale for *$74.99*. *Shipping is free.*",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
       "id": "37994abfca73cd76",
       "title": "American Eagle Cyber Monday Clearance: 60% off + free shipping w/ $75",
       "source": "DealNews Latest",
@@ -331,11 +339,11 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "29e476996c49c4ad",
-      "title": "adidas Cyber Monday Deals: Up to 60% off + extra 40% off + free shipping",
+      "id": "a853b021f67b8549",
+      "title": "eBay Cyber Monday Promo Code: Extra 20% off + free shipping",
       "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/adidas-Cyber-Monday-Deals-Up-to-60-off-extra-40-off-free-shipping/22446835.html?iref=rss",
-      "details": "adidas is taking an extra 40% off nearly everything in its Cyber Monday Sale with the promo code \"CYBER\". It stacks with discounts already as high as 60% and is the best coupon we've seen in months. Examples include the adidas Galaxy 7 Running Shoes at $39, do",
+      "url": "https://www.dealnews.com/eBay-Cyber-Monday-Promo-Code-Extra-20-off-free-shipping/22446848.html?iref=rss",
+      "details": "At eBay, promo code \"CYBERFINDS20\" takes 20% off eligible items across fashion, electronics, home & garden, and more during Black Friday, up to $500 off with two uses per account. Coupon ends November 30. Shop Now at eBay Features Coupon takes 20% off eligible",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -387,11 +395,11 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "a853b021f67b8549",
-      "title": "eBay Cyber Monday Promo Code: Extra 20% off + free shipping",
+      "id": "05afd0598294de7b",
+      "title": "Costco 1-Year Gold Star Membership for $65 w/ $45 Costco Shop Card + free shipping",
       "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/eBay-Cyber-Monday-Promo-Code-Extra-20-off-free-shipping/22446848.html?iref=rss",
-      "details": "At eBay, promo code \"CYBERFINDS20\" takes 20% off eligible items across fashion, electronics, home & garden, and more during Black Friday, up to $500 off with two uses per account. Coupon ends November 30. Shop Now at eBay Features Coupon takes 20% off eligible",
+      "url": "https://www.dealnews.com/Costco-1-Year-Gold-Star-Membership-for-65-w-45-Costco-Shop-Card-free-shipping/22370289.html?iref=rss",
+      "details": "Join Costco as a new Gold Star member for $65, then be sure to enroll in auto renewal of your annual membership, and you'll receive a $45 Digital Costco Shop Card for free via the promo code \"NEWMBR26\". Note that this offer is only valid for new members or tho",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -443,11 +451,11 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "05afd0598294de7b",
-      "title": "Costco 1-Year Gold Star Membership for $65 w/ $45 Costco Shop Card + free shipping",
+      "id": "e270832242706dcc",
+      "title": "HBO Max Basic Black Friday Subscription Deal on Prime Video for $5.49/month for 12 months + free shipping",
       "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Costco-1-Year-Gold-Star-Membership-for-65-w-45-Costco-Shop-Card-free-shipping/22370289.html?iref=rss",
-      "details": "Join Costco as a new Gold Star member for $65, then be sure to enroll in auto renewal of your annual membership, and you'll receive a $45 Digital Costco Shop Card for free via the promo code \"NEWMBR26\". Note that this offer is only valid for new members or tho",
+      "url": "https://www.dealnews.com/HBO-Max-Basic-Black-Friday-Subscription-Deal-on-Prime-Video-for-5-49-month-for-12-months-free-shipping/22446849.html?iref=rss",
+      "details": "HBO Max Basic with Ads is $5.49 per month for 12 months through Amazon, half off the regular $11 monthly price. The plan streams in Full HD and goes up to $11 per month after the first year. This deal ends November 30. Buy Now at Amazon Features Basic with Ads",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -555,11 +563,11 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "cf4721e2f4c224fd",
-      "title": "Fanatics Cyber Monday Sale: Up to an extra 60% off",
+      "id": "46e29c5ee64981a0",
+      "title": "Highlights Silliest Hidden Pictures Puzzles Ever Search-and-Find Book for $5 + free shipping w/ Prime",
       "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Fanatics-Cyber-Monday-Sale-Up-to-an-extra-60-off/22446842.html?iref=rss",
-      "details": "For two days only, Fanatics is taking up to 60% off across the store as part of its Cyber Monday Sale with the promo code \"CYBER60\". It even applies to clearance items, already discounted by up to 85% off, to cut an extra 5% off. Across the store, the coupon w",
+      "url": "https://www.dealnews.com/Highlights-Silliest-Hidden-Pictures-Puzzles-Ever-Search-and-Find-Book-for-5-free-shipping-w-Prime/22437721.html?iref=rss",
+      "details": "This Highlights Hidden Pictures puzzle book is 48% off at Amazon, dropping to $5.19 from $9.99. Give the gift of laugh out loud seek-and-find with the silliest Hidden Pictures book yet for kids 6+! Deal ends November 30. Buy Now at Amazon Features 144 pages wi",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -611,11 +619,11 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "e270832242706dcc",
-      "title": "HBO Max Basic Black Friday Subscription Deal on Prime Video for $5.49/month for 12 months + free shipping",
+      "id": "58fac70972995400",
+      "title": "Sleep Number True Temp Zone Mattress Collection 2-Day Cyber Special: 10% off + free shipping",
       "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/HBO-Max-Basic-Black-Friday-Subscription-Deal-on-Prime-Video-for-5-49-month-for-12-months-free-shipping/22446849.html?iref=rss",
-      "details": "HBO Max Basic with Ads is $5.49 per month for 12 months through Amazon, half off the regular $11 monthly price. The plan streams in Full HD and goes up to $11 per month after the first year. This deal ends November 30. Buy Now at Amazon Features Basic with Ads",
+      "url": "https://www.dealnews.com/Sleep-Number-True-Temp-Zone-Mattress-Collection-2-Day-Cyber-Special-10-off-free-shipping/22430940.html?iref=rss",
+      "details": "Sleep Number's most affordable mattress, now under $2K! The True Temp Zone collection is the brand's first cooling hybrid mattress lineup and is 10% off for a 2-day Cyber Special offer. Delivery is free with any base purchase, plus get a a FREE throw with any ",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -667,11 +675,11 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "f35f1c1e14f893ad",
-      "title": "eBay Black Friday Promo Code: Extra 20% off + free shipping",
+      "id": "752f9542dbf19681",
+      "title": "Goggles4u Cyber Monday Savings: 59% off entire order + $6 shipping",
       "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/eBay-Black-Friday-Promo-Code-Extra-20-off-free-shipping/22443211.html?iref=rss",
-      "details": "At eBay, promo code \"CYBERFINDS20\" takes 20% off eligible items across fashion, electronics, home & garden, and more during the Cyber Week sale, up to $500 off with two uses per account. The coupon ends December 1 at 3 am EST. Shop Now at eBay Features Coupon ",
+      "url": "https://www.dealnews.com/Goggles4-u-Cyber-Monday-Savings-59-off-entire-order-6-shipping/22433899.html?iref=rss",
+      "details": "Cyber Monday savings are here! Get a flat 59% OFF your entire order at Goggles4u with code \"FLAT59\". It's the perfect opportunity to shop for your favorite eyewear and save more on your order. Apply the promo code at checkout and enjoy this fantastic Cyber Mon",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -680,6 +688,22 @@
       "source": "DealNews Latest",
       "url": "https://www.dealnews.com/Nike-Mens-or-Womens-Jordan-Flight-Court-Shoes-for-47-free-shipping-w-50/22447577.html?iref=rss",
       "details": "Use promo code \"CYBER\" to drop the Nike Men's or Women's Jordan Flight Court Shoes to $47.23 in Light Khaki/Desert Khaki/Light Lemon Twist/Phantom. You'd pay around $70 elsewhere. Shipping is free for Nike members with orders of $50 or more (it's free to join)",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "29e476996c49c4ad",
+      "title": "adidas Cyber Monday Deals: Up to 60% off + extra 40% off + free shipping",
+      "source": "DealNews Editors",
+      "url": "https://www.dealnews.com/adidas-Cyber-Monday-Deals-Up-to-60-off-extra-40-off-free-shipping/22446835.html?iref=rss",
+      "details": "adidas is taking an extra 40% off nearly everything in its Cyber Monday Sale with the promo code \"CYBER\". It stacks with discounts already as high as 60% and is the best coupon we've seen in months. Examples include the adidas Galaxy 7 Running Shoes at $39, do",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "cf4721e2f4c224fd",
+      "title": "Fanatics Cyber Monday Sale: Up to an extra 60% off",
+      "source": "DealNews Editors",
+      "url": "https://www.dealnews.com/Fanatics-Cyber-Monday-Sale-Up-to-an-extra-60-off/22446842.html?iref=rss",
+      "details": "For two days only, Fanatics is taking up to 60% off across the store as part of its Cyber Monday Sale with the promo code \"CYBER60\". It even applies to clearance items, already discounted by up to 85% off, to cut an extra 5% off. Across the store, the coupon w",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -748,10 +772,10 @@
     },
     {
       "id": "a32df97961063695",
-      "title": "Walmart Black Friday Deals: Up to 50% off Electronics, Home & Garden, More",
+      "title": "Walmart Cyber Monday Deals: Up to 50% off Electronics, Home & Garden, More",
       "source": "TechBargains",
       "url": "https://www.walmart.com/shop/deals/black-friday",
-      "details": "Walmart Black Friday Deals: Up to 50% off Electronics, Home & Garden, More",
+      "details": "Walmart Cyber Monday Deals: Up to 50% off Electronics, Home & Garden, More",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -1000,14 +1024,6 @@
       "source": "TechBargains",
       "url": "https://www.amazon.com/stores/page/AAB3090C-DE50-4CA9-B3D4-B8D7B12E7476",
       "details": "Logitech Cyber Monday Deals: Up to 50% off Keyboards, Mice, G Gaming Series, Blue Microphones, More",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "4884e9f631d1c35e",
-      "title": "Acer Aspire Lite AMD Ryzen 5 3500U 15.6\" 1080p IPS Laptop $349",
-      "source": "TechBargains",
-      "url": "https://www.walmart.com/ip/Acer-Aspire-Lite-15-Laptop-15-6-IPS-Full-HD-AMD-Ryzen-5-3500U-Processor-AMD-Radeon-Vega-8-Mobile-Graphics-8GB-DDR4-512GB-SSD-Gray-AL15-410P-R5NR-3-Mo/20433867427",
-      "details": "Acer Aspire Lite AMD Ryzen 5 3500U 15.6\" 1080p IPS Laptop $349",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -1880,6 +1896,14 @@
       "source": "TechBargains",
       "url": "https://www.amazon.com/gp/product/B0FT99KCV8/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&th=1",
       "details": "Samsung P9 Express 256GB microSDXC Express Card (Switch 2 Compatible, 800MB/s) $44.99",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "0b580bf5b719e67d",
+      "title": "Gihen 17oz Unscented Oil Degreaser $8.99",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0DH28DVHR/ref=ox_sc_act_title_1?smid=A1AUZQ5T3Q8DYS&th=1",
+      "details": "Gihen 17oz Unscented Oil Degreaser $8.99",
       "status": "needs_official_retailer_price_pair"
     },
     {

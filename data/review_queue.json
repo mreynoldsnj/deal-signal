@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-11-30T10:16:28.433496Z",
-  "count": 281,
+  "generated_at": "2026-11-30T10:39:34.841633Z",
+  "count": 279,
   "candidates": [
+    {
+      "id": "7327d40b55a7fb1b",
+      "title": "Newegg PCDD/Steam Sale: LEGO Star Wars: The Skywalker Saga $4.60 & Many More",
+      "source": "Slickdeals Frontpage",
+      "url": "https://slickdeals.net/f/20407305-newegg-steam-games-lego-star-wars-the-skywalker-saga-4-59-horizon-forbidden-west-complete-edition-24-marvel-tokon-fighting-souls-34-more?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "details": "Newegg [newegg.com] has select *Steam Digital PC Games* on sale for the prices below. Example Deals:[list][*]A Plague Tale: Innocence [newegg.com] *$3.99*[*]A Total War Saga: TROY [newegg.com]...",
+      "status": "needs_official_retailer_price_pair"
+    },
     {
       "id": "f2e64f6178950878",
       "title": "24-Ct 0.12-Oz Gatorade Zero Sugar Electrolyte Powder Drink Mix Sticks (Variety) $4.65",
@@ -24,6 +32,46 @@
       "source": "Slickdeals Frontpage",
       "url": "https://slickdeals.net/f/20440365-9-99-apple-earpods-wired-ear-buds-w-built-in-remote-lightning-or-3-5mm-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "details": "Amazon [amazon.com] has *Apple EarPods Wired Ear Buds w/ Built-in Remote *(Lightning) for *$9.99*. *Shipping is free* with Prime or on $35+ orders. * *One Size* * 3.5mm Aux [amazon.com] -...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "b86413d160113fae",
+      "title": "[SnS, AC] $16.03 or $13.89 | 12-Pack 2.12-Oz Quest Protein Bar (Chocolate Chip Cookie Dough) at Amazon ($1.34 each)",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20441628-sns-ac-16-03-or-13-89-12-pack-2-12-oz-quest-protein-bar-chocolate-chip-cookie-dough-at-amazon-1-34-each?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Amazon [amazon.com] has *12-Pack 2.12-Oz Quest Protein Bar *(Chocolate Chip Cookie Dough) for $21.37 - 20% when you 'clip' the coupon on product page - 5% when you check out via Subscribe & Save =...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "522c1f42d34e6fe2",
+      "title": "Flashforge Creator 5 Pro Multi-Color 4 Nozzle 3D Printer $539.66",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20441706-flashforge-creator-5-pro-multi-color-4-nozzle-3d-printer-539-66?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Use code BFUS130 & QL7M2A6AAMAV Backup Code if BFUS doesn't work - P5JENR71E5TX or USBF120 Second coupon can be found in the store. Either scroll down til you see the store page or press the...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "52694caab706c82c",
+      "title": "Motorola - razr ultra 2025 512GB (Unlocked) - PANTONE Scarab $649.99",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20439663-motorola-razr-ultra-2025-512gb-unlocked-pantone-scarab-649-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Motorola - razr ultra 2025 512GB (Unlocked) - PANTONE Scarab *$649.99* Free shipping. https://www.bestbuy.com/product/m...J39QWYQ3JP",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "b635f93951af15f8",
+      "title": "Sam's Club Members: 3.3-Oz Marc Jacobs Daisy Love Eau So Sweet Eau de Toilette $44.98 + Free S/H On orders $50+",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20436558-sam-s-club-members-3-3-oz-marc-jacobs-daisy-love-eau-so-sweet-eau-de-toilette-44-98-free-s-h-on-orders-50?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Sam's Club [samsclub.com] has for *Members*: *3.3-Oz Marc Jacobs Daisy Love Eau So Sweet Eau de Toilette* on sale for *$44.98*. Shipping is free for Orders $50+ for Sam's Club Members See deals...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "642239529daeb44c",
+      "title": "Staples Cartwright Ergonomic Fabric Swivel Task Chair (Black) $59.99 + Free Shipping",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20437935-staples-cartwright-ergonomic-fabric-swivel-task-chair-black-59-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Staples [staples.com] has *Staples Cartwright Ergonomic Fabric Swivel Task Chair *(Black) on sale for* $59.99*.* Shipping is free.* *About this product (from product page):* Transform your...",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -187,43 +235,227 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "01bfb7be8bf15c83",
-      "title": "$27.99 | 8BitDo 64 Bluetooth Controller (Grey) at Woot!",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20440134-27-99-8bitdo-64-bluetooth-controller-grey-at-woot?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "*Woot!* [woot.com] has *8BitDo 64 Bluetooth Controller *(Grey) for $34.99 - *extra 20%* off with code *SUPER20* (Offer expires 11/30/26 at 11:58pm CT, or while supplies last) = *$27.99*. *Shipping...",
+      "id": "aa23beef5edc8c80",
+      "title": "Autel MaxiCharger 80A Level 2 EV Charger for $909 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/products/Autel/Autel-Maxi-Charger-80-A-Level-2-EV-Charger/566366.html?iref=rss",
+      "details": "This one's built for faster home charging if your EV supports higher amperage, delivering up to 80A rather than the more common 40A or 48A found on most Level 2 chargers, and it's currently $390 off the $1,299 list price on Amazon. Deal ends November 30. Buy N",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "75e32b62ac486769",
-      "title": "$7.74* | BePuzzled Peanuts Snoopy Campfire Original 3D Crystal Puzzle at Amazon",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20440116-7-74-bepuzzled-peanuts-snoopy-campfire-original-3d-crystal-puzzle-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Amazon [amazon.com] has *BePuzzled Peanuts Snoopy Campfire Original 3D Crystal Puzzle* for *$7.74*. *Shipping is free* with Prime or on $35+ orders. *** Previous *Frontpage Deal* at *$7.75* with...",
+      "id": "6ff142f03d958fb2",
+      "title": "Woot Bedding & Bath Bonanza for Up to 71% off + extra 30% off $75 + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Woot-Bedding-Bath-Bonanza-for-Up-to-71-off-extra-30-off-75-free-shipping-w-Prime/22449541.html?iref=rss",
+      "details": "Woot is cutting up to 71% off a selection of bedding and bath items today, including popular sheet sets and bedding from UGG. Plus, if you spend over $75, you'll get an extra 30% off with the promo code \"GETCOZY\". The coupon will take up to a maximum discount ",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "26142ccceaf8feb5",
-      "title": "Prime Members: DURATECH 125A 120V MIG Flux Core Welder w/ Wire Feed & Welding Gun $34.19 + Free Shipping",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20440014-prime-members-duratech-125a-120v-mig-flux-core-welder-w-wire-feed-welding-gun-34-19-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Kaya Depot via Amazon [amazon.com] has for *Prime Members*: *DURATECH 125A 120V MIG Flux Core Welder w/ Wire Feed & Welding Gun* on sale for *$34.19*. *Shipping is free.* Note: Welding wire not...",
+      "id": "a546f4c3182ce986",
+      "title": "Rokid Max2 AR Glasses and Station2 Spatial Computer for $359 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/products/Rokid/Rokid-Max2-AR-Glasses-and-Station2-Spatial-Computer-Bundle/564727.html?iref=rss",
+      "details": "Anyone wanting a portable big-screen setup for movies or gaming without hauling a monitor around will get decent use out of these, and the Station2 adds real spatial computing features beyond basic display glasses. Amazon has the pair for $359 right now, $40 o",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "29309e44691ae9c1",
-      "title": "PowerA Nintendo Switch Enhanced Wired Controller: (Sonic Boost or Mario) $14.99 + Free Shipping",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20439858-powera-nintendo-switch-enhanced-wired-controller-sonic-boost-or-mario-14-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Best Buy [bestbuy.com] has select *PowerA Nintendo Switch Enhanced Wired Controller* on sale for *$14.99*. Shipping is free for My Best Buy members (free to join [bestbuy.com]). Otherwise, select...",
+      "id": "d19d0f45c48afdeb",
+      "title": "Ollny 328-Foot Christmas String Lights for $20 w/ Prime + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/products/Ollny/Ollny-328-Foot-Christmas-String-Lights/566365.html?iref=rss",
+      "details": "Stringing an entire yard or large tree takes a lot of linear footage and 320 feet of connected lights means you likely won't need to piece together multiple sets. Apply coupon code \"5NEDCAA7\" for a savings of $20 as a Prime member. Deal ends December 8. Buy No",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "1e4e17b6b7623b17",
-      "title": "Alley Cat Games Foxglove Farm Tile Placement Board Game $26.24 + Free Shipping w/ Prime or on $35+",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20440275-alley-cat-games-foxglove-farm-tile-placement-board-game-26-24-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Amazon [amazon.com] has *Alley Cat Games Foxglove Farm Tile Placement Board Game* on sale for *$26.24*. Shipping is free w/ Prime or on orders $35+. *Game Details:*[list][*]Players: 1-4[*]Ages:...",
+      "id": "3f8924120477c80a",
+      "title": "Alienware 15 Core 5 210H 15.3\" Gaming Laptop w/ GeForce RTX 4050 for $699 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/products/Alienware/Alienware-15-Core-5-210-H-15-3-Gaming-Laptop-w-Ge-Force-RTX-4050/511148.html?iref=rss",
+      "details": "A Cyber Monday offer, at Walmart, get the Alienware DA15260 gaming laptop for $699. That's a savings of $901. Shipping is free. Buy Now at Walmart Features Intel Core 5 210H processor with up to 4.80 GHz speed 15.3\" WUXGA display with a 165Hz refresh rate 16GB",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "15429f1f167f9f7b",
+      "title": "GobiDex DIY Pinball Machine Kit for $16 + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Gobi-Dex-DIY-Pinball-Machine-Kit-for-16-free-shipping-w-Prime/22449537.html?iref=rss",
+      "details": "At Amazon, get this GobiDex DIY Pinball Machine Kit for $16. It's the best price Amazon has charged for this kit. Shipping is free for Prime members. Buy Now at Amazon",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "29e476996c49c4ad",
+      "title": "adidas Cyber Monday Deals: Up to 60% off + extra 40% off + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/adidas-Cyber-Monday-Deals-Up-to-60-off-extra-40-off-free-shipping/22446835.html?iref=rss",
+      "details": "adidas is taking an extra 40% off nearly everything in its Cyber Monday Sale with the promo code \"CYBER\". It stacks with discounts already as high as 60% and is the best coupon we've seen in months. Examples include the adidas Galaxy 7 Running Shoes at $39, do",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "34cbdc6799efc923",
+      "title": "Gasbye 95kPa Precision Vacuum Sealer for $110 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Gasbye-95-k-Pa-Precision-Vacuum-Sealer-for-110-free-shipping/22449536.html?iref=rss",
+      "details": "Anyone who batch-cooks or buys meat in bulk will get real use out of the 95kPa suction, which pulls more air than typical home sealers to keep food fresher longer in the fridge or freezer. It's $20 off the usual $130 price. Deal ends November 30. Buy Now at Am",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "7bbe9f4c89aa1289",
+      "title": "Woot Toy Clearance: Up to 52% off + extra 50% off 5 items + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Woot-Toy-Clearance-Up-to-52-off-extra-50-off-5-items-free-shipping-w-Prime/22449535.html?iref=rss",
+      "details": "This toy sale at Woot is a great spot to stock up on holiday gifts. On top of existing discounts, if you add five or more items to cart, the final price will be halved at checkout. This is a sale even Santa would shop. The offers are valid through December 5 o",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "f6baf1a5b8163eb0",
+      "title": "VIZIO V-Series V4K50M-08 50\" 4K Smart TV for $148 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/VIZIO-V-Series-V4-K50-M-08-50-4-K-Smart-TV-for-148-free-shipping/22449521.html?iref=rss",
+      "details": "A Cyber Monday Deal, Walmat offers the VIZIO V-Series V4K50M-08 50\" 4K Smart TV for $148. That's $120 off and it beats the Amazon all-time low of $184. Shipping is free. Buy Now at Walmart Features 50\" 4K UHD LED display with Dolby Vision HDR Built-in smart pl",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "8b652ed671772cd1",
+      "title": "Best Buy Cyber Monday Toy Flash Sale: Up to 61% off + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Best-Buy-Cyber-Monday-Toy-Flash-Sale-Up-to-61-off-free-shipping/22449520.html?iref=rss",
+      "details": "Best Buy's Cyber Monday 24-Hour Flash Sale cuts up to 61% off toys from Best Choice Products, Contixo, Joyfy, Ruko, and Veeniix, with flash deal prices running from $10 to $180. The Ruko remote control robot dog is $43, down from $110, and the Best Choice Prod",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "8e84aed15be9b876",
+      "title": "Husqvarna Cyber Monday Deals at Amazon: Up to 24% off + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Husqvarna-Cyber-Monday-Deals-at-Amazon-Up-to-24-off-free-shipping-w-Prime/22449519.html?iref=rss",
+      "details": "During the Amazon Cyber Monday sale, Husqvarna outdoor power equipment is discounted by up to 24% off. The 455 Rancher gas chainsaw drops to $450, down from $590, and the Hedge Master 320iHD60 hedge trimmer is $256, down from $320. Parts and accessories start ",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "7ea974c7d80bc410",
+      "title": "Thyme & Table 10-Piece Stoneware Bakeware Set for $45 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Thyme-Table-10-Piece-Stoneware-Bakeware-Set-for-45-free-shipping/22449518.html?iref=rss",
+      "details": "Walmart has the Thyme & Table 10-Piece Checkered Stoneware Bakeware Set in its Cyber Monday Sale for just $45. That's a steal for a set of this size and almost half its normal price of $87. The set includes baking dishes, a pie dish, a loaf dish, ramekins, and",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "a853b021f67b8549",
+      "title": "eBay Cyber Monday Promo Code: Extra 20% off + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/eBay-Cyber-Monday-Promo-Code-Extra-20-off-free-shipping/22446848.html?iref=rss",
+      "details": "At eBay, promo code \"CYBERFINDS20\" takes 20% off eligible items across fashion, electronics, home & garden, and more during Black Friday, up to $500 off with two uses per account. Coupon ends November 30. Shop Now at eBay Features Coupon takes 20% off eligible",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "f3dff1c142d76555",
+      "title": "Scratch & Dent Unlocked Apple iPhone 14 128GB for $250 + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Scratch-Dent-Unlocked-Apple-iPhone-14-128-GB-for-250-free-shipping-w-Prime/22449517.html?iref=rss",
+      "details": "For one more day at Woot, this refurbished, scratch & dent Apple iPhone 14 is just $250. That's $35 cheaper than our refurb mention from a few days ago and the best deal we've seen in months. Scratch & dent means it shows moderate cosmetic wear but has been te",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "0abe28116e2ff574",
+      "title": "EcoFlow Cyber Monday Deals at Amazon: Up to 49% off + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Eco-Flow-Cyber-Monday-Deals-at-Amazon-Up-to-49-off-free-shipping-w-Prime/22449516.html?iref=rss",
+      "details": "EcoFlow's Cyber Monday event at Amazon discounts portable power stations, power banks, chargers, and home backup systems by up to 49% off. The River 260 Gen4 portable power station is $219, down from $399. The DELTA 3000 Gen4 is $1,299, down from $1,699. Shipp",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "1039103d896c7cea",
+      "title": "Hisense Mini-LED TV Cyber Monday Deals at Best Buy for From $600 w/ Free Party Speaker + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Hisense-Mini-LED-TV-Cyber-Monday-Deals-at-Best-Buy-for-From-600-w-Free-Party-Speaker-free-shipping/22449515.html?iref=rss",
+      "details": "Best Buy's Cyber Monday 24-Hour Flash Sale adds a free Hisense Party Thunder speaker, a $400 value, to select Hisense mini-LED TV purchases. The 55\" Hisense U7 is $600, down from $1,300, and the 100\" U7 is $2,500, down from $4,500. Screen sizes run from 55\" to",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "5ba021053f578ea4",
+      "title": "Imusa Special Edition Electric Espresso Maker for $30 + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/products/Imusa/Imusa-Special-Edition-Electric-Espresso-Maker/497022.html?iref=rss",
+      "details": "At Amazon, get this Imusa Special Edition Electric Espresso Maker for $30. It's the best deal we've seen for this model. Shipping is free. Buy Now at Amazon",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "3147b2e04aeefb31",
+      "title": "Macy's Cyber Monday Coats Sale: Up to 80% off + free shipping w/ $39",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Macys-Cyber-Monday-Coats-Sale-Up-to-80-off-free-shipping-w-39/22449513.html?iref=rss",
+      "details": "For one last day, Macy's Cyber Monday coats sale includes women's, men's, and kids' outerwear from Lauren Ralph Lauren, The North Face, Calvin Klein, DKNY, and MICHAEL Michael Kors, all discounted by up to 80% off. Styles range from hooded puffers with faux-fu",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "5bce0b3621261a0f",
+      "title": "Motorized Solar-Powered Outdoor Roller Shade for $111 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Motorized-Solar-Powered-Outdoor-Roller-Shade-for-111-free-shipping/22324382.html?iref=rss",
+      "details": "At Amazon, clip the on-page coupon to get this Motorized Solar-Powered Outdoor Roller Shade for $111. That's $109 less than our mention from July and the best deal we've seen for this model. It can be controlled through the Yoolax app or a included remote, and",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "8dccddd37c3fe374",
+      "title": "Bark Black Friday Dog Adoption Event at Pupstarz Rescue: Adopt with no fees + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Bark-Black-Friday-Dog-Adoption-Event-at-Pupstarz-Rescue-Adopt-with-no-fees-free-shipping/22433910.html?iref=rss",
+      "details": "This Bark Friday, give a dog a home. Meet adoptable dogs at Pupstarz Rescue with names inspired by Black Friday finds. Bark covers the adoption fee for eligible adoptions of participating dogs directly with Pupstarz Rescue. No purchase necessary. Offer ends No",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "4e12991739317583",
+      "title": "Roku 50R5D5 50\" 4K HDR QLED UHD Smart TV for $200 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/products/Roku/Roku-50-R5-D5-50-4-K-HDR-QLED-UHD-Smart-TV/512276.html?iref=rss",
+      "details": "This Roku Select Series 50\" 4K QLED TV is $200, down from $300. That's the all-time low at Amazon. It has a QLED screen with HDR10, Roku streaming built in, and Apple AirPlay support. Shipping is free. Buy Now at Amazon Features 4K (2160p) resolution Direct li",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "4c16a99b1ecb7f60",
+      "title": "Portta VHS to Digital Converter for $95 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/products/Portta/Portta-VHS-to-Digital-Converter/524702.html?iref=rss",
+      "details": "At Amazon, get this Portta VHS to Digital Converter for $95. It's the best price we could find by $25. It records from VHS players, camcorders, Hi8, Mini DV, DVD players, and retro game consoles without needing a computer or software. The VHS player or camcord",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "66141db096784701",
+      "title": "Samsung Odyssey G9 49\" 144Hz Curved Ultrawide Gaming Monitor for $650 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Samsung-Odyssey-G9-49-144-Hz-Curved-Ultrawide-Gaming-Monitor-for-650-free-shipping/22449511.html?iref=rss",
+      "details": "This Samsung Odyssey G9 49\" curved gaming monitor is $650, down from $1,000. That's the all-time low at Amazon. It has a 32:9 ultrawide VA screen with a 144Hz refresh rate and a height-adjustable stand. Shipping is free. Buy Now at Amazon Features 49\" curved 1",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "75bbd3580199d81f",
+      "title": "Red Bull Energy Drink 8.4-oz. Can Variety 12-Pack for $11 via Sub. & Save + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Red-Bull-Energy-Drink-8-4-oz-Can-Variety-12-Pack-for-11-via-Sub-Save-free-shipping-w-Prime/22449510.html?iref=rss",
+      "details": "At Amazon, check out with Subscribe & Save to get this Red Bull Energy Drink 8.4-oz. Can Variety 12-Pack for $11. It's the best price we could find by $13. Shipping is free for Prime members. Buy Now at Amazon",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "da8b798ff5e47838",
+      "title": "Toshiba M450 QLED 50\" 4K UHD Smart Fire TV for $170 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/products/Toshiba/Toshiba-M450-QLED-50-4-K-UHD-Smart-Fire-TV/518878.html?iref=rss",
+      "details": "As a Cyber Monday lightning deal, Amazon offers this Toshiba M450 50\" 4K TV for $169.99. That's $200 off, $30 under our August mention, and the best price Amazon's ever offered. It supports Dolby Vision, Dolby Atmos, and HDR10+ Adaptive. Game mode adds ALLM, V",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "68274e4f471a065e",
+      "title": "Life is Good Men's Cyber Monday T-Shirt Deals: Extra 30% off + free shipping w/ $35",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Life-is-Good-Mens-Cyber-Monday-T-Shirt-Deals-Extra-30-off-free-shipping-w-35/22449490.html?iref=rss",
+      "details": "Life is Good lists more than 7,000 men's T-shirts, all of which are discounted by an extra 30% in cart for its Cyber Monday Sale. That knocks $9 off the price of most, putting them at just $21. Designs include dogs, fishing, golf, football, and holiday-themed ",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "864fa6737d688903",
+      "title": "Azuna Odor Eliminator and Air Freshener Black Friday Deals: Up to 73% off + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Azuna-Odor-Eliminator-and-Air-Freshener-Black-Friday-Deals-Up-to-73-off-free-shipping/22433931.html?iref=rss",
+      "details": "Say goodbye to everyday odors with Black Friday savings as Azuna offers up to 73% off select odor eliminator and air freshener starter kits via promo code \"BFCM26\". Orders of $60 or more get a free Mystery Bonus Room Kit worth $35, and orders of $100 or more g",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -275,11 +507,11 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "72822127ac910329",
-      "title": "Free Country Cyber Monday Sale: 60% off + free shipping",
+      "id": "3eae788be9a5a968",
+      "title": "FYTOO Black Friday Today's Big Deals: 20% off + free shipping w/ $59",
       "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Free-Country-Cyber-Monday-Sale-60-off-free-shipping/22431123.html?iref=rss",
-      "details": "Get 60% off sale items via code \"CYBER\" during Free Country's Cyber Monday Sale. Shipping is also free, usually adding $9.99 for orders under $99. Shop Now at Free Country Features Softshell, puffer, down, waterproof, and 3-in-1 jackets Quilted, reversible, fl",
+      "url": "https://www.dealnews.com/FYTOO-Black-Friday-Todays-Big-Deals-20-off-free-shipping-w-59/22433935.html?iref=rss",
+      "details": "Enjoy 20% off for a limited time in FYTOO Eyewear's Black Friday Sale. FYTOO offers a wide selection of prescription glasses, sunglasses, and blue light glasses, featuring a variety of fashionable frame designs. Whether you need glasses for everyday wear, work",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -331,11 +563,11 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "8dccddd37c3fe374",
-      "title": "Bark Black Friday Dog Adoption Event at Pupstarz Rescue: Adopt with no fees + free shipping",
+      "id": "2a71784fd9c556d6",
+      "title": "8-Day Peruvian Dream Guided Tour of Peru w/ Machu Picchu & Amazon for $2,500 + shipping not applicable",
       "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Bark-Black-Friday-Dog-Adoption-Event-at-Pupstarz-Rescue-Adopt-with-no-fees-free-shipping/22433910.html?iref=rss",
-      "details": "This Bark Friday, give a dog a home. Meet adoptable dogs at Pupstarz Rescue with names inspired by Black Friday finds. Bark covers the adoption fee for eligible adoptions of participating dogs directly with Pupstarz Rescue. No purchase necessary. Offer ends No",
+      "url": "https://www.dealnews.com/8-Day-Peruvian-Dream-Guided-Tour-of-Peru-w-Machu-Picchu-Amazon-for-2-500-shipping-not-applicable/22431146.html?iref=rss",
+      "details": "A guided tour of Peru. Buy one, get one: book two travellers and the second travels free on the tour price. Final price shown per person based on two travellers. Explore Peru's ancient wonders and breathtaking landscapes on an eight-day adventure through Lima,",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -387,11 +619,11 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "7c8bfc073eb2c8f5",
-      "title": "Home Depot Cyber Monday Appliance Doorbusters: Up to 50% off + bundle offers + free delivery w/ $398",
+      "id": "752f9542dbf19681",
+      "title": "Goggles4u Cyber Monday Savings: 59% off entire order + $6 shipping",
       "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Home-Depot-Cyber-Monday-Appliance-Doorbusters-Up-to-50-off-bundle-offers-free-delivery-w-398/22449319.html?iref=rss",
-      "details": "Home Depot's Cyber Deals Appliance Doorbusters cover 146 products across major appliances and smaller home items with discounts of up to 50% off available. Categories include refrigerators, washers & dryers, dishwashers, and ranges, plus beverage coolers, dehu",
+      "url": "https://www.dealnews.com/Goggles4-u-Cyber-Monday-Savings-59-off-entire-order-6-shipping/22433899.html?iref=rss",
+      "details": "Cyber Monday savings are here! Get a flat 59% OFF your entire order at Goggles4u with code \"FLAT59\". It's the perfect opportunity to shop for your favorite eyewear and save more on your order. Apply the promo code at checkout and enjoy this fantastic Cyber Mon",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -403,251 +635,19 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "91227a09e6e1a3e1",
-      "title": "LEGO Icons Dune Atreides Royal Ornithopter 1,369-Piece Set for $115 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/products/LEGO/LEGO-Icons-Dune-Atreides-Royal-Ornithopter-1-369-Piece-Set/566358.html?iref=rss",
-      "details": "This LEGO Icons Dune Atreides Royal Ornithopter set is $115, which is $50 off. That's the all-time low at Amazon. It's a 1,369-piece build with 8 Dune minifigures, and the wings fold out and flap. Shipping is free. Buy Now at Amazon Features 1,369-piece buildi",
+      "id": "11566edcf49f496d",
+      "title": "Frigidaire 26lbs Portable Compact Stainless Steel Ice Maker $76.49",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B07JBJWP2W/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&th=1",
+      "details": "Frigidaire 26lbs Portable Compact Stainless Steel Ice Maker $76.49",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "00e22d71eba690c2",
-      "title": "Staples Cyber Monday Printing Deals: Extra 60% off + free delivery w/ $35",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Staples-Cyber-Monday-Printing-Deals-Extra-60-off-free-delivery-w-35/22449458.html?iref=rss",
-      "details": "Staples is taking 60% off custom cards, invites, photo gifts, wrapping paper, labels, and calendars with promo code \"81531\" through December 19. Return address labels start at $3 with the code, down from $7, and photo gifts like mugs and coasters start at $4. ",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "0de799f34842c752",
-      "title": "Ninja & Shark Cyber Monday Deals at Amazon: Up to 40% off + free shipping w/ Prime",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Ninja-Shark-Cyber-Monday-Deals-at-Amazon-Up-to-40-off-free-shipping-w-Prime/22449457.html?iref=rss",
-      "details": "Amazon's Ninja Cyber Monday Deals page lists discounts of up to $234 off on Ninja kitchen appliances and Shark vacuums, hair tools, and air purifiers. The Ninja Air Fryer Pro 5-qt. is $79, down from $130, and the Ninja Luxe Café Pro espresso machine is $599, d",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "943d9a002a6e5ce1",
-      "title": "LEGO Disney & Pixar Toy Story Alien 714-Piece Set for $42 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/products/LEGO/LEGO-Disney-Pixar-Toy-Story-Alien-714-Piece-Set/566356.html?iref=rss",
-      "details": "This LEGO Disney & Pixar Toy Story Alien w/ Pizza Planet Rocket Ride set is $18 off at Amazon, a new all-time low. The 714-piece set builds a movable Alien figure and a rocket ride with a turning crank and a coin dispenser. Shipping is free. Buy Now at Amazon ",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "a815e6a8e211deec",
-      "title": "Unlocked Apple iPhone 17 Pro Max 256GB Smartphone for $1,100 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Unlocked-Apple-iPhone-17-Pro-Max-256-GB-Smartphone-for-1-100-free-shipping/22449455.html?iref=rss",
-      "details": "As a Cyber Monday doorbuster deal, Best Buy drops the Unlocked Apple iPhone 17 Pro Max to $1,099.99, a $100 discount. It works with any carrier, and you can get a lower $999.99 price if you activate it with Verizon or AT&T. My Best Buy members get free shippin",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "a853b021f67b8549",
-      "title": "eBay Cyber Monday Promo Code: Extra 20% off + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/eBay-Cyber-Monday-Promo-Code-Extra-20-off-free-shipping/22446848.html?iref=rss",
-      "details": "At eBay, promo code \"CYBERFINDS20\" takes 20% off eligible items across fashion, electronics, home & garden, and more during Black Friday, up to $500 off with two uses per account. Coupon ends November 30. Shop Now at eBay Features Coupon takes 20% off eligible",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "b798fc4380638543",
-      "title": "Walmart Cyber Monday Top 100 Fashion Deals: Up to 80% off + free shipping w/ $35",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Walmart-Cyber-Monday-Top-100-Fashion-Deals-Up-to-80-off-free-shipping-w-35/22449437.html?iref=rss",
-      "details": "Walmart's Cyber Monday Top 100 Fashion Deals covers men's, women's, and kids' clothing, shoes, and jewelry, with pricing starting at $5. Crocs Baya Clogs are $25, down from $50, and Chaps men's quarter zip fleece jackets are $10, down from $25. Wrangler men's ",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "b0d1a81e0b18fa8e",
-      "title": "Walmart Cyber Monday Top 100 Home Improvement Deals: Up to 50% off + free shipping w/ $35",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Walmart-Cyber-Monday-Top-100-Home-Improvement-Deals-Up-to-50-off-free-shipping-w-35/22449436.html?iref=rss",
-      "details": "Walmart's Cyber Monday Top 100 Home Improvement Deals cover power tools, tool storage, home backup power, air purifiers, and garage shelving. The Metabo HPT 18V cordless brad nailer kit is $119, down from $239, and the Milwaukee M18 5.0Ah battery 2-pack is $11",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "041efec0a45ee7aa",
-      "title": "LEGO Editions Lionel Messi 1,458-Piece Collector's Set for $75 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/products/LEGO/LEGO-Editions-Lionel-Messi-1-458-Piece-Collectors-Set/566353.html?iref=rss",
-      "details": "This LEGO Editions Lionel Messi Collector's Set is $75, which is the all-time low at Amazon. It's a 2-in-1 set with 1,458 pieces, a buildable number 10 display, a stats plaque, and a Messi minifigure. The Messi figure stands over 10.5\" tall in its victory pose",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "655b6165b31639aa",
-      "title": "LEGO Icons Optimus Prime 1,508-Piece Set for $126 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/products/LEGO/LEGO-Icons-Optimus-Prime-1-508-Piece-Set/566352.html?iref=rss",
-      "details": "This LEGO Icons Optimus Prime set is $126, down from $180. That's the all-time low at Amazon. It's a 1,508-piece build that converts from Autobot to truck. Shipping is free. Buy Now at Amazon Features 1,508 pieces Converts between robot and truck modes 19 poin",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "cd65131fe0277b78",
-      "title": "Apple EarPods Cyber Monday Deals at Best Buy for $10 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Apple-Ear-Pods-Cyber-Monday-Deals-at-Best-Buy-for-10-free-shipping/22449433.html?iref=rss",
-      "details": "As a Cyber Monday doorbuster deal, Best Buy drops three wired Apple EarPods models to $9.99 each, $10 off their regular price. The lineup covers the USB-C, Lightning, and 3.5mm plug versions, so there's an option for newer iPhones, older iPhones, and headphone",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "88638091b20b07c9",
-      "title": "National Geographic Break Open 10 Premium Geodes for $22 + free shipping w/ Prime",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/National-Geographic-Break-Open-10-Premium-Geodes-for-22-free-shipping-w-Prime/22449432.html?iref=rss",
-      "details": "This National Geographic geode kit is $22, down $3 since our last mention last week. It comes with 10 geodes (9 to crack open plus a pre-sliced display piece), safety goggles, a magnifying glass, and learning guide. Shipping is free for Prime members. Buy Now ",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "2a71784fd9c556d6",
-      "title": "8-Day Peruvian Dream Guided Tour of Peru w/ Machu Picchu & Amazon for $2,500 + shipping not applicable",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/8-Day-Peruvian-Dream-Guided-Tour-of-Peru-w-Machu-Picchu-Amazon-for-2-500-shipping-not-applicable/22431146.html?iref=rss",
-      "details": "A guided tour of Peru. Buy one, get one: book two travellers and the second travels free on the tour price. Final price shown per person based on two travellers. Explore Peru's ancient wonders and breathtaking landscapes on an eight-day adventure through Lima,",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "954c58f5a6c173b4",
-      "title": "CHEF iQ Sense Gen3 Smart Wireless Meat Thermometer for $60 + free shipping w/ Prime",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/CHEF-iQ-Sense-Gen3-Smart-Wireless-Meat-Thermometer-for-60-free-shipping-w-Prime/22449431.html?iref=rss",
-      "details": "This CHEF iQ Sense Gen3 meat thermometer is $60. That's $21 under its 90-day average at Amazon and an all-time low. It has five temperature sensors, a hub for WiFi connectivity, and up to 50 hours of battery life per charge. Shipping is free. Buy Now at Amazon",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "37b2c80400e1ca80",
-      "title": "Apple Mac mini M4 Desktop w/ 512GB SSD (2024) for $1,099 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/products/Apple/Apple-Mac-mini-M4-Desktop-w-512-GB-SSD-2024/488316.html?iref=rss",
-      "details": "As a Cyber Monday doorbuster deal at Best Buy, this Apple Mac mini drops to $1,099. That's $500 off and the best price we've seen. It pairs the M4 Pro chip with 24GB of memory and a 512GB SSD in a 5\" x 5\" case. My Best Buy members get free shipping on all orde",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "3f5e9057c219e49f",
-      "title": "Walmart Cyber Monday Top 100 Toys Deals: Up to 70% off + free shipping w/ $35",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Walmart-Cyber-Monday-Top-100-Toys-Deals-Up-to-70-off-free-shipping-w-35/22449429.html?iref=rss",
-      "details": "Walmart's Cyber Monday Top 100 Toys sale covers action figures, fashion dolls, building sets, board games, and ride-on toys. The Radio Flyer Classic Red Wagon drops to $85, down from $203, while Connect 4 is $6 and Disney Ily 4Ever fashion dolls are $15 each. ",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "840d418753004ce5",
-      "title": "Techmi FacePro Rechargeable Bluetooth Hearing Aids for $258 w/ Prime + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/products/Techmi/Techmi-Face-Pro-Rechargeable-Bluetooth-Hearing-Aids/566349.html?iref=rss",
-      "details": "Designed for people with mild to moderate hearing loss who want Bluetooth streaming without a trip to an audiologist, these rechargeable aids are currently $132 off the $390 list price for Prime members. Deal ends December 1. Buy Now at Amazon Features AI-powe",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "09f03b66686d2722",
-      "title": "Walmart Cyber Monday Top 100 Tech Deals: Up to 85% off + free shipping w/ $35",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Walmart-Cyber-Monday-Top-100-Tech-Deals-Up-to-85-off-free-shipping-w-35/22449415.html?iref=rss",
-      "details": "Walmart's Cyber Monday Top 100 Tech Deals mixes laptops, TVs, gaming gear, and accessories. The Alienware 15.3\" gaming laptop with RTX 3050 graphics is $699, down from $1,600, and the Apple MacBook Neo 13\" drops to $599. On the smaller end, the VIZIO 50\" 4K Sm",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "0113e88bc04afde5",
-      "title": "Roborock Qrevo Edge 3 Pro Robot Vacuum and Mop for $850 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/products/Roborock/Roborock-Qrevo-Edge-3-Pro-Robot-Vacuum-and-Mop/541107.html?iref=rss",
-      "details": "This one suits anyone tired of babying a robot vacuum around furniture legs, with edge-focused brushes and mapping designed to actually clean corners instead of avoiding them. It's $650 (43%) off the $1,500 list price. Buy Now at Amazon Features 36,000 Pa suct",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "e270832242706dcc",
-      "title": "HBO Max Basic Black Friday Subscription Deal on Prime Video for $5.49/month for 12 months + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/HBO-Max-Basic-Black-Friday-Subscription-Deal-on-Prime-Video-for-5-49-month-for-12-months-free-shipping/22446849.html?iref=rss",
-      "details": "HBO Max Basic with Ads is $5.49 per month for 12 months through Amazon, half off the regular $11 monthly price. The plan streams in Full HD and goes up to $11 per month after the first year. This deal ends November 30. Buy Now at Amazon Features Basic with Ads",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "80d839f0f7682980",
-      "title": "Songmics 47.2\" Lockable Jewelry Cabinet for $72 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/products/Songmics/Songmics-47-2-Lockable-Jewelry-Cabinet/492250.html?iref=rss",
-      "details": "Handy for anyone who wants their jewelry organized and off the dresser top, with a lockable door and built-in LED-lit mirror for getting ready. At $71.78, that's $28.21 (28%) off the $99.99 list price. Deal ends December 13. Buy Now at Amazon Features Full-len",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "575a9e61ffee11e6",
-      "title": "Best Buy Apple iPad Air M4 Cyber Monday Deals for $150 off, from $599 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Best-Buy-Apple-iPad-Air-M4-Cyber-Monday-Deals-for-150-off-from-599-free-shipping/22449411.html?iref=rss",
-      "details": "Best Buy's Cyber Monday doorbuster deal cuts $150 off a range of Apple iPad Air M4 models, including both the 11\" and 13\" sizes. The 11\" Wi-Fi 128GB model drops to $599 in Space Gray or Purple, and the 13\" Wi-Fi 128GB starts at $799. Wi-Fi + Cellular unlocked ",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "46adbfbbe27d3ead",
-      "title": "HP OmniBook 3 Snapdragon C 16\" Laptop for $199 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/HP-Omni-Book-3-Snapdragon-C-16-Laptop-for-199-free-shipping/22449410.html?iref=rss",
-      "details": "This HP OmniBook 3 16\" laptop is $120 off during Walmart's Cyber Monday Sale. Shipping is free. Buy Now at Walmart Features 16\" 2K IPS display at 1920x1200 resolution Snapdragon C processor 4GB memory & 128GB UFS storage Windows 11 Home with a dedicated Copilo",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "c33694482052ae64",
-      "title": "Neslako Folding Sofa Bed Chair for $38 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/products/Neslako/Neslako-Folding-Sofa-Bed-Chair/532050.html?iref=rss",
-      "details": "Works well for tight apartments or guest rooms where a dedicated bed frame isn't practical, since it folds flat for sleeping and converts back to a chair with pillow and blanket included. Amazon has it at $38, which is $38 (50%) off the $76 list price. Apply c",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "015f3324716e6c5f",
-      "title": "eBay Live Best of Holiday Deals for Bidding from $1",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/eBay-Live-Best-of-Holiday-Deals-for-Bidding-from-1/22449408.html?iref=rss",
-      "details": "eBay is running its Best of Holiday event on eBay Live with livestream auctions and flash deals from lots of stores, and bidding starting at just a buck. Here you can save big bucks on sneakers, tools, fragrances, coins, and Christmas decor. For example, Bose ",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "a4ee25bcb43d6a6c",
-      "title": "Apple Watch Ultra 4 Cyber Monday Deals at Best Buy: $150 off + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Apple-Watch-Ultra-4-Cyber-Monday-Deals-at-Best-Buy-150-off-free-shipping/22449407.html?iref=rss",
-      "details": "As a Cyber Monday doorbuster deal, Best Buy takes $150 off select Apple Watch Ultra 4 models with GPS and cellular. The Ocean Band, Trail Loop, and Alpine Loop versions start at $649, down from $799. Milanese Loop models are $749, down from $899. My Best Buy m",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "752f9542dbf19681",
-      "title": "Goggles4u Cyber Monday Savings: 59% off entire order + $6 shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Goggles4-u-Cyber-Monday-Savings-59-off-entire-order-6-shipping/22433899.html?iref=rss",
-      "details": "Cyber Monday savings are here! Get a flat 59% OFF your entire order at Goggles4u with code \"FLAT59\". It's the perfect opportunity to shop for your favorite eyewear and save more on your order. Apply the promo code at checkout and enjoy this fantastic Cyber Mon",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "f92b91c056694833",
-      "title": "adidas Terrex Cyber Monday Sale: Up to 45% off + extra 40% off + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/adidas-Terrex-Cyber-Monday-Sale-Up-to-45-off-extra-40-off-free-shipping/22449389.html?iref=rss",
-      "details": "adidas is cutting an extra 40% off Terrex outdoor gear for Cyber Monday with the promo code \"CYBER\". It's the best coupon we've seen from adidas in months and puts many of the brand's hiking shoes at under $40 (though stock is limited). You can also shop trail",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "29e476996c49c4ad",
-      "title": "adidas Cyber Monday Deals: Up to 60% off + extra 40% off + free shipping",
-      "source": "DealNews Editors",
-      "url": "https://www.dealnews.com/adidas-Cyber-Monday-Deals-Up-to-60-off-extra-40-off-free-shipping/22446835.html?iref=rss",
-      "details": "adidas is taking an extra 40% off nearly everything in its Cyber Monday Sale with the promo code \"CYBER\". It stacks with discounts already as high as 60% and is the best coupon we've seen in months. Examples include the adidas Galaxy 7 Running Shoes at $39, do",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "05afd0598294de7b",
-      "title": "Costco 1-Year Gold Star Membership for $65 w/ $45 Costco Shop Card + free shipping",
-      "source": "DealNews Editors",
-      "url": "https://www.dealnews.com/Costco-1-Year-Gold-Star-Membership-for-65-w-45-Costco-Shop-Card-free-shipping/22370289.html?iref=rss",
-      "details": "Join Costco as a new Gold Star member for $65, then be sure to enroll in auto renewal of your annual membership, and you'll receive a $45 Digital Costco Shop Card for free via the promo code \"NEWMBR26\". Note that this offer is only valid for new members or tho",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "864fa6737d688903",
-      "title": "Azuna Odor Eliminator and Air Freshener Black Friday Deals: Up to 73% off + free shipping",
-      "source": "DealNews Editors",
-      "url": "https://www.dealnews.com/Azuna-Odor-Eliminator-and-Air-Freshener-Black-Friday-Deals-Up-to-73-off-free-shipping/22433931.html?iref=rss",
-      "details": "Say goodbye to everyday odors with Black Friday savings as Azuna offers up to 73% off select odor eliminator and air freshener starter kits via promo code \"BFCM26\". Orders of $60 or more get a free Mystery Bonus Room Kit worth $35, and orders of $100 or more g",
+      "id": "485298371c54574e",
+      "title": "Philips Hue Signe 1040-Lumens 22\" Smart LED Table Lamp $139.26",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B09BDL522H/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&th=1",
+      "details": "Philips Hue Signe 1040-Lumens 22\" Smart LED Table Lamp $139.26",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -800,14 +800,6 @@
       "source": "TechBargains",
       "url": "https://www.amazon.com/gp/product/B0FQFB8FMG/ref=sw_img_1?smid=ATVPDKIKX0DER&psc=1",
       "details": "Apple AirPods Pro 3 Active Noise Cancellation Wireless Earbuds $149.00",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "c1964bffb19dd156",
-      "title": "Apple $100 eGift Card with $15 Amazon Gift Card for $100",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/promotion/psp/A3H4M7R4XXJML0",
-      "details": "Apple $100 eGift Card with $15 Amazon Gift Card for $100",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -1840,14 +1832,6 @@
       "source": "TechBargains",
       "url": "https://www.amazon.com/gp/product/B0F9L4QQ23/ref=ox_sc_act_title_1?smid=A21Z0HWIETDNW5&th=1",
       "details": "Dafotil 1:18 Monster Truck Amphibious Remote Control Car $17.44",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "6317c9be9f2ad5d4",
-      "title": "Logitech MX Brio Ultra HD 4K 1080p 60 FPS Webcam $161.99",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B0BFJ4CRKD/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&th=1",
-      "details": "Logitech MX Brio Ultra HD 4K 1080p 60 FPS Webcam $161.99",
       "status": "needs_official_retailer_price_pair"
     },
     {

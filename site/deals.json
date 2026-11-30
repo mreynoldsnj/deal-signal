@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:40:30.191506Z",
+  "generated_at": "2026-11-30T17:14:06.094808Z",
   "minimum_discount_percent": 35,
   "evidence_policy": "official_retailer_price_pair_only",
   "deals": [],
@@ -8,7 +8,7 @@
     {
       "source": "Slickdeals Frontpage",
       "status": "ok",
-      "items": 9
+      "items": 12
     },
     {
       "source": "Slickdeals Popular",
@@ -23,7 +23,7 @@
     {
       "source": "DealNews Editors",
       "status": "ok",
-      "items": 47
+      "items": 48
     },
     {
       "source": "TechBargains",

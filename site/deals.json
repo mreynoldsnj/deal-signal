@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:07:23.532972Z",
+  "generated_at": "2026-12-17T14:34:59.915624Z",
   "minimum_discount_percent": 35,
   "evidence_policy": "official_retailer_price_pair_only",
   "deals": [],
@@ -8,7 +8,7 @@
     {
       "source": "Slickdeals Frontpage",
       "status": "ok",
-      "items": 6
+      "items": 14
     },
     {
       "source": "Slickdeals Popular",

@@ -1,285 +1,605 @@
 {
-  "generated_at": "2026-12-20T07:55:56.775416Z",
-  "count": 280,
+  "generated_at": "2026-12-20T14:22:45.285896Z",
+  "count": 283,
   "candidates": [
     {
-      "id": "89e2d6c0a9f083ad",
-      "title": "2.2L THE NORTH FACE Jester Lumbar Fanny Pack (Lemon Mist-Pear) $12.20",
+      "id": "3576c4dffa397c58",
+      "title": "171-Pc LEGO Botanicals Cosmos Flower Toy Building Set + $4.50 Walmart Cash $7.80 + Free Pickup",
       "source": "Slickdeals Frontpage",
-      "url": "https://slickdeals.net/f/20560446-the-north-face-jester-lumbar-pack-lemon-mist-pear-one-size-fanny-pack-with-water-repellent-finish-2-2-liters-crossbody-adjustable-strap-12-22?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20563194-4-50-wm-cash-lego-botanicals-cosmos-flowers-171-pcs-11514-7-82?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "details": "Walmart has *171-Pc LEGO Botanicals Cosmos Flower Toy Building Set* (15514) *+ $4.50 Walmart Cash* ('clip' Walmart cash on product page) for *$7.82*. Select free store pickup where stock permits....",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "71ce280b7c959ab1",
+      "title": "$50 Uber/Uber Eats eGift Card or Singing eGift Card (Digital Delivery) $42.50",
+      "source": "Slickdeals Frontpage",
+      "url": "https://slickdeals.net/f/20559087-50-uber-uber-eats-gift-card-digital-42-5-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "details": "$50 Uber eGC https://www.amazon.com/Uber-Uber_...B0FQN3J52F $50 Uber Singing eGift Card https://www.amazon.com/Uber-Singi...B0HPGGFK3S",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "4a9cce0562e24dfc",
+      "title": "Pokémon Legends: Z-A (Switch) $30 + Free Pickup",
+      "source": "Slickdeals Frontpage",
+      "url": "https://slickdeals.net/f/20562984-pok-mon-legends-z-a-switch-30-free-pickup?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "details": "Free shipping for Red Card Holders, or at $35. Or store pickup where available * Product Link [target.com]",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "c7f48308c4f3c9e5",
+      "title": "Hyrule Warriors: Age of Imprisonment (Switch 2) $35",
+      "source": "Slickdeals Frontpage",
+      "url": "https://slickdeals.net/f/20562972-hyrule-warriors-age-of-imprisonment-nintendo-switch-2-34-99-target?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "details": "Free shipping for Red Card holders At Target. or choose store pickup where available. Or free shipping at $35. * Target Link [target.com] https://www.target.com/p/product/-/A-94971840",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "387502fde1b841d8",
+      "title": "Great Clips Haircut Coupon (Participating U.S. Stores) $5 Off (Use Within 2 Weeks)",
+      "source": "Slickdeals Frontpage",
+      "url": "https://slickdeals.net/f/20561688-great-clips-haircut-coupon-participating-u-s-stores-5-off?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "details": "Great Clips [greatclips.com] (salon locator [greatclips.com]) offers their *$5 Off* *Haircut Coupon* when you click on the '*Print Coupon*' link to generate your offer/code. Coupon is valid at *any...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "cd977c0fef0ab81e",
+      "title": "Logitech K400 Plus Wireless Touch TV Keyboard for PC-Connected TV $25",
+      "source": "Slickdeals Frontpage",
+      "url": "https://slickdeals.net/f/20550990-logitech-k400-plus-wireless-touch-tv-keyboard-for-pc-connected-tv-25?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "details": "Logitech K400 Plus Wireless Touch TV Keyboard for PC-Connected TV - Black | Easy media control, built-in touchpad, HTPC for PC-connected TV, compatible with Windows, Android, Chrome OS, Laptop,...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "39d47b5e99415626",
+      "title": "Tomb Raider: Definitive Survivor Trilogy (PS4 Digital Download) $5",
+      "source": "Slickdeals Frontpage",
+      "url": "https://slickdeals.net/f/20550336-tomb-raider-definitive-survivor-trilogy-ps4-digital-download-4-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "details": "PlayStation Store has *Tomb Raider: Definitive Survivor Trilogy* (PS4 Digital Download) on sale for *$4.99*. Thanks to Community Member *Slick_Drone* for sharing this deal Note: Must login to...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "f2c98e1b12bdbf22",
+      "title": "Disney Marvel Spider-Man Toddler Clogs (4 Colors) $7",
+      "source": "Slickdeals Frontpage",
+      "url": "https://slickdeals.net/f/20503749-disney-marvel-spider-man-toddler-clogs-4-colors-7?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "details": "Amazon [amazon.com] has *Disney Marvel Spider-Man Kids Clogs (Blue, 8 Toddler)* for *$11.99*. Shipping is free w/ Prime or on orders $35+. This item is sold by Ground Up Shop [amazon.com] and...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "d7084d8ceb9e5e19",
+      "title": "Mass Effect Legendary Edition (PS4 Digital Download) $6",
+      "source": "Slickdeals Frontpage",
+      "url": "https://slickdeals.net/f/20552925-5-99-mass-effect-legendary-edition-ps4-digital-download-at-playstation-store?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "details": "*Playstation Store* [playstation.com] has *Mass Effect™ Legendary Edition *(PS4 Digital Download) for *$5.99*. *Price*: *$54* lower (90% savings) than the list price of *$59.99* *Customer...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "ab669bac15ee9d78",
+      "title": "Final Fantasy VII Rebirth (PS5 Digital Download) $7.50",
+      "source": "Slickdeals Frontpage",
+      "url": "https://slickdeals.net/f/20550165-final-fantasy-vii-rebirth-ps5-digital-7-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "details": "PlayStation Store has *Final Fantasy VII Rebirth (PS5 Digital) for $7.49* https://store.playstation.com/en-...8264580163",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "79120c98370ae445",
+      "title": "Chaps Men's Crewneck Pullover Sweater (Various) $10 + Free S&H on $35+",
+      "source": "Slickdeals Frontpage",
+      "url": "https://slickdeals.net/f/20514804-chaps-men-s-crewneck-pullover-sweater-various-10-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "details": "Walmart [walmart.com] has *Chaps Men's Crewneck Pullover Sweater* (Various) on sale for *$10*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on orders $35+. *Features:* *...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "2fb91c5677909a4e",
+      "title": "Half-Life: Alyx (PC VR Digital Download) $15",
+      "source": "Slickdeals Frontpage",
+      "url": "https://slickdeals.net/f/20561922-14-99-half-life-alyx-steam?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "details": "Steam has *Half-Life: Alyx* (PC VR Digital Download) on sale for *$14.99*. Thanks to Community Member *SilverSeeker* for sharing this deal.[LIST][*]Note: A Steam account is required to purchase...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "81e346d9cd3a87fb",
+      "title": "The Legend of Zelda: Ocarina of Time (Switch 2 Digital Code) $55",
+      "source": "Slickdeals Frontpage",
+      "url": "https://slickdeals.net/f/20558982-54-99-the-legend-of-zelda-ocarina-of-time-switch-2-digital-code-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "details": "Amazon Services LLC via Amazon has *The Legend of Zelda: Ocarina of Time* (Nintendo Switch 2 Digital Code) on sale for *$54.99*. Thanks to Community Member *phoinix* for sharing this deal Note,...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "872bf8adda03db02",
+      "title": "The Walking Dead: The Telltale Definitive Series (PC Digital Download) $5",
+      "source": "Slickdeals Frontpage",
+      "url": "https://slickdeals.net/f/20555685-4-99-the-walking-dead-the-telltale-definitive-series-steam?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "details": "Steam [steampowered.com] has *The Walking Dead: The Telltale Definitive Series* on sale for *$4.99*. *Deal Info:*[LIST][*]Current price: *$4.99* * Matches the *lowest price* seen on Steam in at...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "f6d62aedd0013308",
+      "title": "20-Film The Chow Yun-Fat Collection (Digital 4K UHD/HD) $20",
+      "source": "Slickdeals Frontpage",
+      "url": "https://slickdeals.net/f/20554587-appletv-the-chow-yun-fat-20-film-collection-4k-19-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "details": "https://tv.apple.com/us/movie-bun...ueylrvk23l A Better Tomorrow 4K A Better Tomorrow II 4K A Better Tomorrow III 4K Hard Boiled 4K The Killer 4K Once a Thief 4K City on Fire 4K Prison on...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "869da5feb9bf8cce",
+      "title": "GTPlayer - Gaming Chair Breathable Fabric Ergonomic Computer Desk Chair - AGRAY $108.99",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20562423-gtplayer-gaming-chair-breathable-fabric-ergonomic-computer-desk-chair-agray-108-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "https://www.bestbuy.com/product/g...u/10118063",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "6fd9864a12a03e2e",
+      "title": "2 Pack Amazon Basics 12W One Port USB-A Portable Wall Charger (2.4A) $4.99 + Free S&H w/ Prime at Woot!",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20563218-2-pack-amazon-basics-12w-one-port-usb-a-portable-wall-charger-2-4a-4-99-free-s-h-w-prime-at-woot?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Woot! has Amazon Basics 12W One Port USB-A Portable Wall Charger (2.4A) for Phones (iPhone 16/15/14/13/12 for $4.99. Shipping is free for Amazon Prime Members , or is otherwise $6 per order. ...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "560011c1a63a923e",
+      "title": "[Open Box Excellent] Logitech - MK270 Full-size Wireless Membrane Keyboard and Mouse Bundle for PC $14",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20551041-open-box-excellent-logitech-mk270-full-size-wireless-membrane-keyboard-and-mouse-bundle-for-pc-14?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Logitech - MK270 Full-size Wireless Membrane Keyboard and Mouse Bundle for PC - Black Open Box - Excellent - $14 https://www.bestbuy.com/product/l...=excellent New - $20...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "b85e884c94248760",
+      "title": "5-Oz belVita Energy Snack Bites (Banana, Blueberry) $2.38 w/ S&S + Free Shipping w/ Prime or on $35+",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20541915-5-oz-belvita-energy-snack-bites-banana-blueberry-2-38-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Amazon [amazon.com] has *5-Oz belVita Energy Snack Bites* on sale for $3.97 - 35% off when you 'clip' the coupon on product page [amazon.com] - an additional 5% = *$2.38* as listed below when you...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "727c052857366fb9",
+      "title": "HP - OmniBook 3 - 16\" 2K Touchscreen - Intel Core 5 320 - 8GB, 512GB $480",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20553228-hp-omnibook-3-16-2k-touchscreen-intel-core-5-320-8gb-512gb-480?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "HP - OmniBook 3 - 16\" 2K Touchscreen Laptop - Intel Core 5 320 (2026) - 8GB Memory - 512GB Storage - Mica Silver 16-bu0415dx/DJ6K5UA $480 https://www.bestbuy.com/product/h...J3PPH5WSP8 ...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "8804e7c88f4dcd52",
+      "title": "LG 27 inch IPS Gaming Monitor FHD 155Hz 1ms G-Sync FreeSync HDR10, 27G41WB",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20562060-lg-27-inch-ips-gaming-monitor-fhd-155hz-1ms-g-sync-freesync-hdr10-27g41wb?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Walmart has LG 27 inch IPS Gaming Monitor FHD 155Hz 1ms G-Sync FreeSync HDR10, 27G41WB for $89 + FS. https://www.walmart.com/ip/203991...8cbb98a613",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "5013563c8eae63a3",
+      "title": "Deyeek Men's Fleece Sweatpants Open Bottom Straight Leg Sweat Pants for Men $17.99",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20535591-deyeek-men-s-fleece-sweatpants-open-bottom-straight-leg-sweat-pants-for-men-17-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "deyeek via Amazon has Men's Fleece Sweatpants Open Bottom Cotton Sweat Pants with Pockets for $ 17.99 when you use code *RFR09CZ5 *at checkout https://www.amazon.com/dp/B0CC5S5NJN?",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "46eeab8cbd7961a6",
+      "title": "Lowe's Essentials 10 -Pack Black Plastic Clothes Hanger 16.5-in x 9-in $1.50",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20550552-lowe-s-essentials-10-pack-black-plastic-clothes-hanger-16-5-in-x-9-in-1-50?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Lowe’s rewards members ( free to join ) get a $1 off when you add to cart. Available for pick up and free shipping Overview Ideal hangers for everyday use Use to organize your clothing and...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "0acce656affe62e1",
+      "title": "$51.73 Walgreens Pick up earn $25 Wags Cash and $15 P&G Rebate 3 x Charmin Ultra Strong or Soft 12 Mega+ = 72 rolls + filler",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20563095-51-73-walgreens-pick-up-earn-25-wags-cash-and-15-p-g-rebate-3-x-charmin-ultra-strong-or-soft-12-mega-72-rolls-filler?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "NOTE: Total of Charmin after discounts is $49, a small filler listed below will be needed to hit $50 to qualify for all the Wags Cash and to do the $15 Visa P&G Rebate. If banking towards the $25...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "f1433fedd7e16514",
+      "title": "LEGO Storage Brick Square with Santa Recruitment Bag Red $7,79",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20562741-lego-storage-brick-square-with-santa-recruitment-bag-red-7-79?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "seems to be a bundle LEGO Storage Brick Square with Santa Recruitment Bag Red Stackable LEGO Storage Brick. Strong, safe and durable translucent plastic ...",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "501c35999ab353de",
+      "title": "Metallica: Master Of Puppets Remastered (CD w/ AutoRip MP3) $5.00 + Free Shipping w/ Prime or on $35+",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20563164-metallica-master-of-puppets-remastered-cd-w-autorip-mp3-5-00-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Amazon [amazon.com] has *Metallica: Master Of Puppets Remastered (CD w/ AutoRip MP3)* for *$5.00*. Shipping is free w/ Prime or on $35+.",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "4d9a52074c1f6927",
+      "title": "Arrival (4K UHD + Blu-ray + Digital) $15.52 Amazon.com",
+      "source": "Slickdeals Popular",
+      "url": "https://slickdeals.net/f/20562993-arrival-4k-uhd-blu-ray-digital-15-52-amazon-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
       "details": "",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "9cf2c499eeb46c12",
-      "title": "Costco Members: 2-Pk $50 Fandango eGift Card (Email Delivery) $75",
-      "source": "Slickdeals Frontpage",
-      "url": "https://slickdeals.net/f/20561679-costco-members-two-50-fandango-e-gift-cards-for-74-99-12-19-12-20?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "details": "Costco is selling two $50 E-Gift Cards for $74.99 $5 manufacturer's savings is valid 12/19/26 through 12/20/26. While supplies last. Limit 5 per member ...",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "63ff02539bd50b61",
-      "title": "3-Oz Jet-Puffed Marshmallow Bits (Vanilla) $1.15",
-      "source": "Slickdeals Frontpage",
-      "url": "https://slickdeals.net/f/20561565-3-oz-jet-puffed-marshmallow-bits-rainbow-vanilla-from-1-15-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "details": "Amazon [amazon.com] has* select 3-Oz Jet-Puffed Marshmallow Bits* on sale from $1.64 - 25% off when you 'clip' the coupon on product page [amazon.com] - 5% off when you checkout via Subscribe & Save...",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "5c786099f2bce534",
-      "title": "Sanrio Hello Kitty & Friends Kids’ Faux Leather Mini Shoulder Bag (Light Blue) $7 & More + Free Pickup",
-      "source": "Slickdeals Frontpage",
-      "url": "https://slickdeals.net/f/20561805-disney-princess-or-hello-kitty-kids-faux-leather-mini-shoulder-bag-6-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "details": "Sanrio Hello Kitty and Friends Kids’ Faux Leather Mini Shoulder Bag, Light Blue https://www.walmart.com/ip/Disney...0186172715 Disney https://www.walmart.com/ip/Disney...0230961833 See...",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "8b8b3b02f03004ee",
-      "title": "Razer Basilisk V3 Wired Chroma RGB Gaming Mouse (Black) $30",
-      "source": "Slickdeals Frontpage",
-      "url": "https://slickdeals.net/f/20559444-razer-basilisk-v3-wired-chroma-rgb-ergonomic-gaming-mouse-30-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "details": "Amazon [amazon.com] has *Razer Basilisk V3 Wired Chroma RGB Ergonomic Gaming Mouse* for *$29.99*. *Shipping is free* with Prime or on $35+",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "578e69a65bbd8aee",
-      "title": "Dr. Seuss The Grinch Boys' Hooded One-Piece Blanket Sleeper $8",
-      "source": "Slickdeals Frontpage",
-      "url": "https://slickdeals.net/f/20560854-dr-seuss-the-grinch-hooded-one-piece-blanket-sleeper-sizes-4-12-7-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "details": "Walmart [walmart.com] has *Dr. Seuss The* *Grinch Hooded One-Piece Blanket Sleeper* on sale for *$7.99*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on orders $35+. ...",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "79c6a3f031a7c476",
-      "title": "Amazon: 4K UHD Blu-ray Movies (Limited Selection) 3+ Movies for $33 Total (up to $100 in discounts)",
-      "source": "Slickdeals Frontpage",
-      "url": "https://slickdeals.net/f/20556504-amazon-4k-uhd-blu-ray-movies-limited-selection-3-movies-for-33-total-up-to-100-in-discounts?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "details": "Seems like it's $33 regardless the number of movies you add to cart. https://www.amazon.com/promotion/...psp_pc_atc",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "8a36c7727ba3464e",
-      "title": "Sam's Club Members: Magic The Gathering: Marvel Superheroes Assemble & Play Box $17.90 + Free S&H on $50+ w/ Plus",
-      "source": "Slickdeals Frontpage",
-      "url": "https://slickdeals.net/f/20556255-magic-the-gathering-marvel-6-pack-plus-lands-17-91?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "details": "6 pack of Marvel super heroes with 30 lands included. Includes a promo card as well. Perfect for a draft night! https://www.samsclub.com/ip/Magic...om=/search",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "c5ed18dfea238698",
-      "title": "Bitvae D2 Rechargeable Electric Toothbrush (Black) w/ 8 Brush Heads & Case $10",
-      "source": "Slickdeals Frontpage",
-      "url": "https://slickdeals.net/f/20554503-9-99-bitvae-d2-rechargeable-electric-toothbrush-black-w-8-brush-heads-case-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "details": "Bitvae via Amazon [amazon.com] has *Bitvae D2 Rechargeable Electric Toothbrush *(Black) w/ 8 Brush Heads & Case for *$9.99*. *Shipping is free* with Prime or on $35+ orders. *** Previous...",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "ca3afffd34fb08cc",
-      "title": "Klein Tools KNECT 16-in-1 Impact-Rated Hybrid Screwdriver $20",
-      "source": "Slickdeals Frontpage",
-      "url": "https://slickdeals.net/f/20551830-klein-tools-knect-16-in-1-impact-rated-hybrid-screwdriver-20-free-shipping-w-prime-or-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "details": "Amazon [amazon.com] has *Klein Tools 32516HD KNECT 16-in-1 Impact-Rated Hybrid Screwdriver/Nut Driver Set* on sale for *$19.98*. Shipping is free w/ Prime or on orders $35+. Lowe's [lowes.com] has...",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "076f7f47701a6d61",
-      "title": "Mead 2027 15-Month Weekly & Monthly Planner (5.5\" x 8.5\", Aralia) $2.95",
-      "source": "Slickdeals Frontpage",
-      "url": "https://slickdeals.net/f/20551275-mead-2027-15-month-weekly-monthly-planner-5-5-x-8-5-various-colors-from-2-96-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "details": "Amazon [amazon.com] has *Mead 2027 15-Month Weekly & Monthly Planner 5.5\" x 8.5\" (Various Colors)* on sale from *$2.96*. Shipping is free w/ Prime or on orders $35+. Available Options:...",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "9eecf03f963e840a",
-      "title": "Clinique 2-Piece Happy to Go Perfume Spray Gift Set (0.34-Oz Each) $15 + Free Store Pickup at Macy's or Free Shipping on $39+",
+      "id": "fd692569f16c4e2b",
+      "title": "Lenovo - IdeaPad Slim 3 15.3\" 2k Laptop - AMD Ryzen 5 125 - 8GB, 256GB $380",
       "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20559240-clinique-2-piece-happy-to-go-perfume-spray-gift-set-0-34-oz-each-15-free-store-pickup-at-macy-s-or-free-shipping-on-39?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Macy's [macys.com] has *Clinique 2-Piece Happy to Go Perfume Spray Gift Set (0.34-Oz Each)* on sale for *$15*. Select free store pickup where available, otherwise shipping is free on orders $39+ for...",
+      "url": "https://slickdeals.net/f/20563254-lenovo-ideapad-slim-3-15-3-2k-laptop-amd-ryzen-5-125-8gb-256gb-380?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Lenovo - IdeaPad Slim 3 15.3\" 2k Laptop - AMD Ryzen 5 125 (2026) - 8GB Memory - 256GB Storage - Cosmic Blue Model: 83KA00BFUS $700 https://www.bestbuy.com/product/l...JJGH3F445V and...",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "5528ecd2b94e4568",
-      "title": "Aeropostal Apparel: Men's Jeans (Various Styles/Colors) from $19.99, Women's Jeans (Various Styles/Colors) from $19.99, More + Free Shipping on $25+",
+      "id": "8583293cb1635f7c",
+      "title": "ALTRA Men's Lone Peak 9 Trail Running Shoe (Various Sizes & Colors) $85.00",
       "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20559222-aeropostal-apparel-men-s-jeans-various-styles-colors-from-19-99-women-s-jeans-various-styles-colors-from-19-99-more-free-shipping-on-25?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Aeropostale.com [aeropostale.com] has *Up to 70% Off Select Men's or Women's Apparel.* Shipping is free on orders $25+ Example Deals: [LIST][*]Men's Jeans[LIST][*]Super Baggy Jean...",
+      "url": "https://slickdeals.net/f/20562624-altra-men-s-lone-peak-9-trail-running-shoe-various-sizes-colors-85-00?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "SJ DEALS AND BEYOND INC. via Amazon [amazon.com] has *ALTRA Men's Lone Peak 9 Trail Running Shoe (10, Grey)* for *$85.00*. *Shipping is free* w/ Prime or on $35+ orders. That's a better price than...",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "6f466206c15be079",
-      "title": "4-Pack Towmax 1\" x 10' Retractable Ratchet Straps w/ Soft Loops $34.28 + Free Shipping w/ Prime or on $35+",
+      "id": "a44bd1ef9e92895e",
+      "title": "Van Halen: Live in New Haven, CT, 1986 (Vinyl) $18.51 + Free Shipping w/ Prime or on $35+",
       "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20561820-4-pack-towmax-1-x-10-retractable-ratchet-straps-w-soft-loops-34-28-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Woot via Amazon [amazon.com] has *4-Pack Towmax 1\" x 10' Retractable Ratchet Straps w/ Soft Loops* on sale for *$34.28*. Shipping is free w/ Prime or on orders $35+.",
+      "url": "https://slickdeals.net/f/20562414-van-halen-live-in-new-haven-ct-1986-vinyl-18-51-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Amazon [amazon.com] has *Van Halen \"Live In New Haven, CT, 1986\" (Vinyl)* for $33.99 - $15.48 off when you 'clip' the coupon on product page [amazon.com] = *$18.51*. Shipping is free w/ Prime or on...",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "6677d7b417d3795a",
-      "title": "Save up to 50% on select LEGO building sets and figures Bestbuy.com",
+      "id": "9e186108c4492116",
+      "title": "BULOVA Super Seville 262kHz Green Dial Men's Watch Item No. 97B237 $459",
       "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20562444-save-up-to-50-on-select-lego-building-sets-and-figures-bestbuy-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "https://www.bestbuy.com/site/prom...ct-on-lego",
+      "url": "https://slickdeals.net/f/20563077-bulova-super-seville-262khz-green-dial-men-s-watch-item-no-97b237-459?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "BULOVA Super Seville 262kHz Green Dial Men's Watch Item No. 97B237 HOLIDAY20 https://www.jomashop.com/bulova-s...7b237.html *WHITE DIAL $429 w/code DB35...",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "f4da6776ab55d1a6",
-      "title": "Vecukty 1:18 High Speed All Terrain RC Car Up to 32+MPH w/ 4WD Off-Road Monster Truck and 2 Batteries $39.99",
+      "id": "07e70e7a6f987f0f",
+      "title": "Dell 15: 15\" FHD+ IPS 400-nits Touch, Ryzen 7 250, 16GB DDR5, 512GB SSD $699.99",
       "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20532228-vecukty-1-18-high-speed-all-terrain-rc-car-up-to-32-mph-w-4wd-off-road-monster-truck-and-2-batteries-39-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Vecukty *1:18 High Speed All Terrain RC Car Up to 32+MPH w/ 4WD Off-Road Monster Truck and 2 Batteries* $39.99 [i]4WD All-Terrain Grip：1:18 four-wheel drive with deep-tread tires, suitable for...",
+      "url": "https://slickdeals.net/f/20562375-dell-15-15-fhd-ips-400-nits-touch-ryzen-7-250-16gb-ddr5-512gb-ssd-699-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Available at: * Best Buy [bestbuy.com] * Best Buy via eBay [ebay.com] Dell 15\" 2K Touchscreen Laptop AMD Ryzen 200 Series Ryzen 7 2026 16GB Memory 512GB Storage Celestial Blue - Best Buy ...",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "7e52c720905ee364",
-      "title": "[Costco Members] - Petlibro Cordless Pet Water Fountain - Until 12/31/2026 $49.99",
+      "id": "b14786e948a627c4",
+      "title": "LEGO Technic Mighty Machines Building Toy 42233 $3.49",
       "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20556285-costco-members-petlibro-cordless-pet-water-fountain-until-12-31-2026-49-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Item 1973046 Model 62-36115-01W $15 manufacturer's savings is* valid 12/1/26 through 12/31/26*. While supplies last. Limit 5 per member. Costco Regular price: $64.99 Available Colors: Black...",
+      "url": "https://slickdeals.net/f/20562684-lego-technic-mighty-machines-building-toy-42233-3-49?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "https://www.target.com/p/lego-tec...nk=sametab",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "64f1bdaeed9c7360",
-      "title": "2-Pack 18-Oz Clorox Fraganzia Cedarwood Sage In-Wash Scent Booster Crystals $3.79 w/ S&S + Free Shipping w/ Prime or on $35+",
+      "id": "a405dfe8033b3a26",
+      "title": "$1499.99 Acer Predator Orion Gaming Desktop Intel Core Ultra 7 265KF GeForce RTX 5060 Ti 16GB DDR5 1TB SSD Black",
       "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20561919-2-pack-18-oz-clorox-fraganzia-cedarwood-sage-in-wash-scent-booster-crystals-3-79-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Amazon [amazon.com] has *2-Pack 18-Oz Clorox Fraganzia Cedarwood Sage In-Wash Scent Booster Crystals* for $6.32 - 35% off when you 'clip' the coupon on product page [amazon.com] - 5% off when you...",
+      "url": "https://slickdeals.net/f/20563062-1499-99-acer-predator-orion-gaming-desktop-intel-core-ultra-7-265kf-geforce-rtx-5060-ti-16gb-ddr5-1tb-ssd-black?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "https://www.bestbuy.com/product/a...JX5V2XG3S2 Also available at best buy via ebay https://www.ebay.com/itm/32720831...Swza5rI3vt",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "4ddc2ac2d7fed6c7",
-      "title": "LEGO - Creator 3 in 1 Retro Telephone Kids Building Toy, 31174 $14.99",
+      "id": "5e1e9542b2d7fb5c",
+      "title": "Omada 7, BE5000 Wireless Access Point, 2.5G Port, w/ DC Adapter(EAP720) | WiFi 7 Reconditioned like new $85.19 + Free Shipping $85.15",
       "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20562435-lego-creator-3-in-1-retro-telephone-kids-building-toy-31174-14-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "https://www.bestbuy.com/product/l...JXPLL2TPYT",
+      "url": "https://slickdeals.net/f/20552181-omada-7-be5000-wireless-access-point-2-5g-port-w-dc-adapter-eap720-wifi-7-reconditioned-like-new-85-19-free-shipping-85-15?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Amazon Resale via Amazon has the TP-Link Omada BE5000 Wi-Fi 7 Access Point with Wall plug adapter or POE Powered(POE Adapter/POE Switch sold separately) for $85.15 in Reconditioned - Like New...",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "4bdaa30575e31441",
-      "title": "TP-Link Tapo & Kasa Smart Home Sale: Tapo 2K Wireless Smart Video Doorbell $38 & More + Free Shipping w/ Prime or on $35+",
+      "id": "d2c885b5a68205fc",
+      "title": "200 Sq Ft Amazon Basics Plastic Food Wrap $2.61 w/ S&S + Free Shipping w/ Prime or on $35+",
       "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20561367-tp-link-tapo-kasa-smart-home-sale-tapo-2k-wireless-smart-video-doorbell-38-more-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Amazon [amazon.com] has select *TP-Link Tapo & Kasa Smart Home Products* on sale below. *Shipping is free* with Prime or on $35+ orders. *Robot Vacuums * * Robot Vacuum and Mop with Self-Cleaning...",
+      "url": "https://slickdeals.net/f/20558238-200-sq-ft-amazon-basics-plastic-food-wrap-2-61-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Amazon [amazon.com] has *200 Sq Ft Amazon Basics Plastic Food Wrap* on sale for $2.75 - 5% off when you checkout via Subscribe & Save = *$2.61*. Shipping is free w/ Prime or on orders $35+. Note:...",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "601b5f1482b02bf0",
-      "title": "HYLEORY Heated Blanket Electric Throw 50\"x60\", Soft Blanket $29.98",
+      "id": "62d69713d07f5468",
+      "title": "National Geographic Crystal Tree Forest Science Craft Kit by Blue Marble $12.99 + Free Shipping w/ Prime or on $35+",
       "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20555442-hyleory-heated-blanket-electric-throw-50-x60-soft-blanket-29-98?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Amazon has HYLEORY Electric Heated Throw Blanket for $29.98 when you use code *54UEIXQC *at checkout https://www.amazon.com/dp/B0H6N5L2MW?",
+      "url": "https://slickdeals.net/f/20549745-national-geographic-crystal-tree-forest-science-craft-kit-by-blue-marble-12-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "details": "Amazon [amazon.com] has *National Geographic Crystal Tree Forest Science Craft Kit by Blue Marble* on sale for *$12.99*. Shipping is free w/ Prime or on orders $35+.",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "561c8bfa82c204b2",
-      "title": "The North Face Women's Isabella 3.0 20L Backpack w/ 16\" Laptop Sleeve (Gardenia White Dark Heather/Gravel) $28.66 + Free Shipping w/ Prime or on $35+",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20562027-the-north-face-women-s-isabella-3-0-20l-backpack-w-16-laptop-sleeve-gardenia-white-dark-heather-gravel-28-66-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Amazon [amazon.com] has *The North Face Women's Isabella 3.0 20L Backpack w/ 16\" Laptop Sleeve (Gardenia White Dark Heather/Gravel)* on sale for $40.94 - 30% off when you 'clip' the coupon on product...",
+      "id": "8a4b90bec50d1763",
+      "title": "Vamvo Portable 1080P Mini Projector w/ WiFi, HDMI, & USB for $76 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Vamvo-Portable-1080-P-Mini-Projector-w-Wi-Fi-HDMI-USB-for-76-free-shipping/22501039.html?iref=rss",
+      "details": "To get this deal, sign in to your Walmart account (it’s free to join) and clip the coupon on the product page. (It’s visible only when you’re signed in.) This mini projector handles a 200-inch display and connects via HDMI or USB with a built-in speaker. Walma",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "a36f3af27356718b",
-      "title": "13-Oz Chips Ahoy! Original Chocolate Chip Cookies $2.35 w/ S&S + Free Shipping w/ Prime or on $35+",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20540253-13-oz-chips-ahoy-original-chocolate-chip-cookies-2-35-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Amazon [amazon.com] has *13-Oz Chips Ahoy! Original Chocolate Chip Cookies* on sale for $3.92 - 35% off when you 'clip' the coupon on product page [amazon.com] - 5% off when you checkout via...",
+      "id": "5177febba1d28769",
+      "title": "Jomgand K25 3,750A 12V Portable Jump Starter for $29 + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/products/Jomgand/Jomgand-3-750-A-12-V-Portable-Jump-Starter/562704.html?iref=rss",
+      "details": "Worth keeping in your trunk or garage if you drive an older vehicle or just want backup for a dead battery, since this handles gas engines up to 9.0L and diesels up to 7.0L. At $28.58, that's $41.37 off the $69.95 list price. Apply coupon code \"JGK25P2611\" for",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "c560a00c84628d1a",
-      "title": "Save up to 50% on select LEGO sets from",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20562369-save-up-to-50-on-select-lego-sets-from?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Save up to 50% on select LEGO sets *$7.49* Shipping is free for My Best Buy Members (free to join) or select free store pickup where stock permits. LEGO - Bluey Grannies with Bingo and Bluey...",
+      "id": "80e711d8e1a49c60",
+      "title": "Anytiti 60W 24V Dimmable LED Driver for $21 + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Anytiti-60-W-24-V-Dimmable-LED-Driver-for-21-free-shipping-w-Prime/22501055.html?iref=rss",
+      "details": "This driver suits anyone wiring under-cabinet lighting or LED strips that need stable, flicker-free dimming, Apply coupon code \"ROAX4YYI\" for a savings of $22. Buy Now at Amazon Features 5-in-1 dimming supports TRIAC, ELV, MLV, 0-10V, PWM 100-277V input with 6",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "cb282871f104e61c",
-      "title": "CRAFTSMAN 140-Piece Impact Driver Bit Set $29.98 + Free Shipping w/ Prime or on $35+",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20561322-craftsman-140-piece-impact-driver-bit-set-29-98-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Amazon [amazon.com] has *CRAFTSMAN 140-Piece Impact Driver Bit Set (CMAF140SET)* on sale for *$29.98*. Shipping is free w/ Prime or on orders $35+. * Per Amazon, this is a *365-day low price*. ...",
+      "id": "96e396c125fc499a",
+      "title": "Jaszdot 32\" Touch Screen Kiosk for $769 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss",
+      "details": "Businesses setting up self-service checkouts, registration desks, or interactive displays can use the large touch display without building a custom enclosure. Apply coupon code \"OP3U5G3S\" for a savings of $630. Buy Now at Amazon Features 32-inch 1080p IPS inte",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "07e83f03768478a3",
-      "title": "4-Pack 0.31-Oz Created for Macy's Break Apart Lip Balm Set $10 + Free Store Pickup at Macy's or Free Shipping on $39+",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20542146-4-pack-0-31-oz-created-for-macy-s-break-apart-lip-balm-set-10-free-store-pickup-at-macy-s-or-free-shipping-on-39?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Macy's [macys.com] has *4-Pack 0.31-Oz Created for Macy's Break Apart Lip Balm Set* on sale for *$10*. Select free store pickup where available, otherwise shipping is free on orders $39+ for Star...",
+      "id": "eb6ccf63a84d2efc",
+      "title": "WDFUT 11\" 128GB Android Tablet Bundle w/ Keyboard & Case for $110 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss",
+      "details": "This 11-inch tablet bundles a keyboard, making it a practical pick for students or anyone who wants a budget-friendly setup for typing notes and browsing without buying accessories separately. At $110, that's $60 off the $170 list price. Apply coupon code \"APT",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "8460643196fff21d",
-      "title": "National Geographic 150-Piece Magnetic Marble Run Building Set $51.99 + Free Shipping",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20561871-national-geographic-150-piece-magnetic-marble-run-building-set-51-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Amazon [amazon.com] has *National Geographic 150-Piece Magnetic Marble Run Building Set* on sale for *$51.99*. *Shipping is free*.",
+      "id": "933519e06564eda9",
+      "title": "Rechargeable LED Flashlight for $10 + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Rechargeable-LED-Flashlight-for-10-free-shipping-w-Prime/22501043.html?iref=rss",
+      "details": "Power outages or camping trips are where this flashlight earns its keep, with a rechargeable battery so you're not burning through disposables, and it's currently $14 off, 60% off the list price. Apply coupon code \"HC6XPBR9\" for a total savings of $14. Buy Now",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "59fcb6f7644cc208",
-      "title": "Straight Talk Samsung Galaxy A17 5G free + clear case & screen protector when you activate on a $45 Silver Unlimited plan or higher.",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20557962-straight-talk-samsung-galaxy-a17-5g-free-clear-case-screen-protector-when-you-activate-on-a-45-silver-unlimited-plan-or-higher?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Samsung Galaxy A17 5G 128GB Get it free + clear case & screen protector ($19.99 value) when you activate on a $45 Silver Unlimited plan or higher. https://www.straighttalk.com/all-...5g-prepaid",
+      "id": "ee4bd585d133f1e6",
+      "title": "Amazon Music Unlimited 3-Month Trial: Free for 3 months + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Amazon-Music-Unlimited-3-Month-Trial-Free-for-3-months-free-shipping/22516134.html?iref=rss",
+      "details": "New Amazon Music Unlimited subscribers pay $0 for the first 3 months, then the plan auto-renews at $12 per month until canceled. The subscription covers 100 million ad-free songs, offline downloads, and one Audible audiobook each month. The offer runs until Ja",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "c052200a40a8f0dc",
-      "title": "Open Boxes: Apple MacBook Pro (2026): 14\" PROLED XDR Touch, M5 Pro, 24GB RAM, 1TB SSD, Space Black $2391.99",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20562342-open-boxes-apple-macbook-pro-2026-14-proled-xdr-touch-m5-pro-24gb-ram-1tb-ssd-space-black-2391-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Open Boxes [bestbuy.com] (YMMV) available: * Excellent - *$2556.99* * Good - *$2474.99* * Fair - *$2391.99* Apple MacBook Pro 14 inch Laptop with PROLED XDR Touch Display M5 Pro chip with 15...",
+      "id": "9458c51757335037",
+      "title": "Multi-Pack Apparel Finds at Woot for From $5.99 + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Multi-Pack-Apparel-Finds-at-Woot-for-From-5-99-free-shipping-w-Prime/22522390.html?iref=rss",
+      "details": "Woot is running a multi-pack apparel sale covering hoodies, joggers, sweatpants, dress shirts, and jackets for men, women, and kids. A 6-pack of men's fleece joggers with zip pockets is $33, and Levi's boxer briefs start at $17. Prime members get free shipping",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "b1f55997e6ab47be",
-      "title": "$2.49: Geometry Dash @ Steam",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20561037-2-49-geometry-dash-steam?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Steam [steampowered.com] has *Geometry Dash* on sale for *$2.49*. *Deal Info:* * Current price: *$2.49* * Popularity: *28,495 current Steam players* * Customer reviews: *Very Positive, 93%...",
+      "id": "9a16a4bff6227e2b",
+      "title": "Simply Air Filters at Woot for From $22 + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Simply-Air-Filters-at-Woot-for-From-22-free-shipping-w-Prime/22522389.html?iref=rss",
+      "details": "Here you'll find deals on a selection of Simply air filters, with prices starting from $21.99. Shipping is free for Prime members. Deal ends January 21. Buy Now at Woot! An Amazon Company",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "eb7bc5e796f8069c",
-      "title": "Educational Insights Pete the Cat Papercraft Paper Doll Set $7.49 + Free Shipping w/ Prime or on $35+",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20535150-educational-insights-pete-the-cat-papercraft-paper-doll-set-7-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Amazon [amazon.com] has *Educational Insights Pete the Cat Papercraft Paper Doll Set * for *$7.49*. Shipping is free w/ Prime or on $35+.",
+      "id": "d8fcbb26540b22cd",
+      "title": "Certified Refurb Amazon Smart Thermostat for $33 + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/products/Amazon/Amazon-Smart-Thermostat/299252.html?iref=rss",
+      "details": "At Woot, get this refurb Amazon Smart Thermostat for $33. It's the best deal we've seen for this model in any condition. Shipping is free for Prime members. A 1-year warranty is included. Buy Now at Woot! An Amazon Company Features ENERGY STAR certified 2.4GHz",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "95bf571295d8c40d",
-      "title": "PINSPARK Women's Joggers Pants with Pockets, Stretch Athletic Track Pants $12.99",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20536785-pinspark-women-s-joggers-pants-with-pockets-stretch-athletic-track-pants-12-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "",
+      "id": "7805f5959fc9466c",
+      "title": "Logitech Gaming Deals at Woot: Up to 56% off + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Logitech-Gaming-Deals-at-Woot-Up-to-56-off-free-shipping-w-Prime/22522368.html?iref=rss",
+      "details": "Woot has Logitech gaming gear on sale, including the G309 Lightspeed Wireless Gaming Mouse at $40, down from $90. The G920 Driving Force Racing Bundle is $200, and the lineup also covers keyboards, headsets, streaming lights, and speakers. The G435 and Zone 90",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "e5968b4c41382b49",
-      "title": "[AC] $23.99 | 4-Pack 46-Oz Corelle Chip Resistant Glass Meal Bowls at Amazon",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20561490-ac-23-99-4-pack-46-oz-corelle-chip-resistant-glass-meal-bowls-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Amazon [amazon.com] has *4-Pack 46-Oz Corelle Chip Resistant Glass Meal Bowls* for $36.99 - $13.00 when you 'clip' the coupon on product page = *$23.99*. *Shipping is free*. *Savings* Coupon...",
+      "id": "9a970d060ed3131d",
+      "title": "Guitars, Accessories, & More Sale at Woot: Up to 66% off + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Guitars-Accessories-More-Sale-at-Woot-Up-to-66-off-free-shipping-w-Prime/22522362.html?iref=rss",
+      "details": "Woot is discounting guitars, basses, microphones, and effects pedals through December 22. The Fender Newporter Classic acoustic guitar w/ gig bag is $550, and the Yamaha TRBX604 4-string bass is $500. Pro audio gear is in the mix too, including Shure wireless ",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "70751dcc7b39ea76",
-      "title": "$25.20: Under Armour Men's HeatGear Armour Leggings",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20562183-25-20-under-armour-men-s-heatgear-armour-leggings?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Amazon.com [amazon.com] has *Under Armour Men's HeatGear Armour Leggings, 011 Gray, MD* on sale for *$25.20*. *Available:*[list][*](011) Mod Gray / / Black[list][*]X-Small [amazon.com] - *$24.80*...",
+      "id": "c847d08d9fa2c65c",
+      "title": "Everything for Your Little One Sale at Woot: Up to 72% off + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Everything-for-Your-Little-One-Sale-at-Woot-Up-to-72-off-free-shipping-w-Prime/22522361.html?iref=rss",
+      "details": "Woot is running a baby and toddler sale, with the Britax Willow Brook S+ travel system at $200, down from $470. Cribs, safety gates, play mats, high chairs, and feeding gear are also in the mix, with prices starting at $7. Prime members get free shipping. Deal",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "4aa7e616f71c48e1",
-      "title": "$79.99, FS, RK, GearWrench 1/4\", 3/8\", 1/2\" Drive Mechanics Tool Set, 202 Piece",
-      "source": "Slickdeals Popular",
-      "url": "https://slickdeals.net/f/20537982-79-99-fs-rk-gearwrench-1-4-3-8-1-2-drive-mechanics-tool-set-202-piece?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "details": "Rural King has GearWrench 1/4\", 3/8\", 1/2\" Drive Mechanics Tool Set, 202 Piece for $79.99. shipping is free.. If store pickup is available, you may be able to earn $10 in rural King rewards...",
+      "id": "aa6266eef8b73079",
+      "title": "WeShare Health Nonprofit Healthcare Sharing Membership: Up to 60% off + $149 off",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/We-Share-Health-Nonprofit-Healthcare-Sharing-Membership-Up-to-60-off-149-off/22516014.html?iref=rss",
+      "details": "WeShare Health, a nonprofit Christian alternative to traditional health insurance, costs up to 60% less and offers access to a nationwide PPO network, unlimited telehealth and more. Plus, use code \"SANTADEAL\" to waive the $149 application fee through December ",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "946a0577448760e4",
+      "title": "Woot Shoe Good to Be True Sale: Up to 70% off + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Woot-Shoe-Good-to-Be-True-Sale-Up-to-70-off-free-shipping-w-Prime/22522360.html?iref=rss",
+      "details": "Woot's Shoe Good To Be True sale sorts its shoes into six groups: women's size 7.5 & under, women's size 8 & up, men's size 9.5 & under, men's size 10 & up, kids', and unisex. Prime members get free shipping. Deal ends December 26. Shop Now at Woot! An Amazon ",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "81bd8c9a950cc204",
+      "title": "Happy Nuts Comfort Cream Anti-Chafing Deodorant for $8.99 via Sub. & Save + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Happy-Nuts-Comfort-Cream-Anti-Chafing-Deodorant-for-8-99-via-Sub-Save-free-shipping-w-Prime/22522359.html?iref=rss",
+      "details": "At Amazon, get this Happy Nuts Comfort Cream Anti-Chafing Deodorant for $8.99 when you check out with Subscribe & Save. It's the best deal we've seen for this cream deodorant. It's a 3.4-oz. aluminum-free cream that goes on as a lotion and dries to a powder, a",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "0f8c8dcca07daefb",
+      "title": "Lee Men's Heritage Relaxed Straight Leg Jeans for $16 + free shipping w/ $35",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Lee-Mens-Heritage-Relaxed-Straight-Leg-Jeans-for-16-free-shipping-w-35/22522358.html?iref=rss",
+      "details": "At Walmart, get these Lee Men's Heritage Relaxed Straight Leg Jeans for $16. It's the best price we could find by $19. Shipping is free on orders of $35 or more. Buy Now at Walmart",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "533fbb35e5107891",
+      "title": "Lee Men's Dayton High Top Shoes for $20 + free shipping w/ $35",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Lee-Mens-Dayton-High-Top-Shoes-for-20-free-shipping-w-35/22522343.html?iref=rss",
+      "details": "At Walmart, get these Lee Men's Dayton High Top Shoes for $20. It's the best price we could find by $25. Shipping is free on orders of $35 or more. Buy Now at Walmart",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "868479ff081aac64",
+      "title": "Amazon Holiday Sale Gift Card Deals: Up to 20% off + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Amazon-Holiday-Sale-Gift-Card-Deals-Up-to-20-off-free-shipping-w-Prime/22504739.html?iref=rss",
+      "details": "Here you'll find a large selection of deals on gift cards, with everything marked up to 20% off. Shipping is free for Prime members. Shop Now at Amazon",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "98e024cb03dd8491",
+      "title": "LG 27G41WB 27\" 1080p 144Hz IPS Gaming Monitor for $89 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/LG-27-G41-WB-27-1080-p-144-Hz-IPS-Gaming-Monitor-for-89-free-shipping/22522342.html?iref=rss",
+      "details": "This LG 27G41WB 27\" gaming monitor is $89 at Walmart, down from $169. It's a 1080p IPS panel with a 144Hz native refresh rate that overclocks to 155Hz, plus HDMI and DisplayPort inputs. Shipping is free on this order, too. Buy Now at Walmart Features 27\" 1080p",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "ba751d4adec0aa94",
+      "title": "RVshare RV Rental Deals for $100 off RV rentals of $600+ + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/RVshare-RV-Rental-Deals-for-100-off-RV-rentals-of-600-free-shipping/22477011.html?iref=rss",
+      "details": "Save $100 on RV bookings of $600 or more with code \"NEWYEAR100\". This deal ends January 3, 2027. Buy Now at RVshare Features RVshare is a peer to peer RV Marketplace. Promo codes apply to the rental price only – this does not include taxes, fees, upgrades, del",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "3035fe52c4a9bf7b",
+      "title": "Gaialoop 5\" Bait Knife w/ Sheath for $20 + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Gaialoop-5-Bait-Knife-w-Sheath-for-20-free-shipping-w-Prime/22522325.html?iref=rss",
+      "details": "This Gaialoop 5\" bait knife is $20 for Prime members. That's a new all-time low on Amazon, $2 below the previous low. It has a German stainless steel fixed blade with a nonstick coating and a serrated spine, and the included sheath has vent openings for draina",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "682aeea32d439773",
+      "title": "12\" x 98-Foot Waterproof Boat Trailer Bunk Carpet for $25 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/12-x-98-Foot-Waterproof-Boat-Trailer-Bunk-Carpet-for-25-free-shipping/22522324.html?iref=rss",
+      "details": "At Amazon, get this 12\" x 98-Foot Waterproof Boat Trailer Bunk Carpet for $25. That's the all-time low at Amazon. It's black polyester marine carpet that's 0.31\" thick, treated against moisture, and meant for bunk boards, boat lifts, and runners. Shipping is f",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "d91762796f857133",
+      "title": "National Tree Company 7-Foot Dunhill Fir Artificial Christmas Tree for $65 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/products/National-Tree-Company/National-Tree-Company-7-Foot-Dunhill-Fir-Artificial-Christmas-Tree/376712.html?iref=rss",
+      "details": "This National Tree Company Dunhill Fir artificial Christmas tree is $65. That's the all-time low at Amazon. It's an unlit 7-footer with a 55\" base, 2,144 branch tips, and hinged branches that drop down for setup, and it comes with a metal stand. Shipping is fr",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "692a95c00fd29831",
+      "title": "Fleximounts 5x3-Foot Waterproof Oil Spill Garage Floor Mat for $12 + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Fleximounts-5-x3-Foot-Waterproof-Oil-Spill-Garage-Floor-Mat-for-12-free-shipping-w-Prime/22522322.html?iref=rss",
+      "details": "This Fleximounts garage floor mat is $12 at Amazon. That's the all-time low at Amazon, and $1 less than when we last covered it in September. It's a 4'11\" x 3' polyester mat that absorbs oil and water, with a non-slip backing, and you can trim it with scissors",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "41824bbd2b2b3429",
+      "title": "48\" Waterproof Grill Cover for $16 + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/48-Waterproof-Grill-Cover-for-16-free-shipping-w-Prime/22522315.html?iref=rss",
+      "details": "This Demiwise grill cover is $16, the all-time low at Amazon. It has three layers of waterproof, dustproof, UV-resistant fabric and a buckle and drawstring closure, and it fits burner grills up to 48\" long. Shipping is free for Prime members. Buy Now at Amazon",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "de5186254b86b434",
+      "title": "Spider-Man Men's Mechanic Shirt for $10 + free shipping w/ $35",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Spider-Man-Mens-Mechanic-Shirt-for-10-free-shipping-w-35/22522306.html?iref=rss",
+      "details": "At Walmart, get this Spider-Man Men's Mechanic Shirt for $9.68. It's the best deal we could find by $10. Shipping is free on orders of $35 or more. Buy Now at Walmart",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "02f8041c19246571",
+      "title": "Costco 1-Year Gold Star Membership for $65 w/ $45 Costco Shop Card",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Costco-1-Year-Gold-Star-Membership-for-65-w-45-Costco-Shop-Card/22515638.html?iref=rss",
+      "details": "Join Costco as a new Gold Star member for $65, then be sure to enroll in auto renewal of your annual membership, and you'll receive a $45 Digital Costco Shop Card for free via the promo code \"NEWMBR26\". Note that this offer is only valid for new members or tho",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "aad1370f4d81db94",
+      "title": "The North Face Isabella 3.0 Backpack for $41 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/The-North-Face-Isabella-3-0-Backpack-for-41-free-shipping/22522305.html?iref=rss",
+      "details": "At Amazon, get this The North Face Isabella 3.0 Backpack for $41. It's the best deal we've seen for this backpack. Shipping is free. Buy Now at Amazon Features 20-liter capacity Padded laptop sleeve fits laptops up to 16\" Measures 20\" x 11.5\" x 7\" and weighs 1",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "0563dfbd557ce01f",
+      "title": "Libin Men's Hiking Cargo Pants for $15 + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Libin-Mens-Hiking-Cargo-Pants-for-15-free-shipping-w-Prime/22522304.html?iref=rss",
+      "details": "At Amazon, get these Libin Men's Hiking Cargo Pants for $15. It's the best deal Amazon has offered for these pants and a strong price for a pair of hiking pants in general. Shipping is free for Prime members. Buy Now at Amazon",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "c917dbd0ff21afae",
+      "title": "Enbrighten UltraPro Color-Changing Rechargeable LED Lantern for $13 + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Enbrighten-Ultra-Pro-Color-Changing-Rechargeable-LED-Lantern-for-13-free-shipping-w-Prime/22522303.html?iref=rss",
+      "details": "Enbrighten's UltraPro rechargeable LED lantern is $13 at Amazon. That's the all-time low at Amazon. It has 12 color settings plus dimmable white light, a flashlight base, and a USB-A port that can charge a phone. Shipping is free for Prime members. Buy Now at ",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "0ee6895d8eb122e6",
+      "title": "Mead Press-It Seal-It #10 Security Envelopes 45-Count for $2 + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Mead-Press-It-Seal-It-10-Security-Envelopes-45-Count-for-2-free-shipping-w-Prime/22522302.html?iref=rss",
+      "details": "At Amazon, get this Mead Press-It Seal-It #10 Security Envelopes 45-Count for $2.07. It's the best deal we could find by $2. They have a privacy lining and a peel-and-seal strip, and they're made in the U.S.A. Shipping is free for Prime members. Buy Now at Ama",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "52d25b748a1c4a38",
+      "title": "Costway 1.5-Cubic-Foot Portable Clothes Dryer for $162 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/products/Costway/Costway-1-5-Cubic-Foot-Portable-Clothes-Dryer/540691.html?iref=rss",
+      "details": "This Costway 1.5-cubic-foot portable dryer is $18 off, bringing it to $162. That's the all-time low at Amazon. It's a vented 110V dryer with an 850W heater and a stainless steel tub, and it weighs 37 lbs. so it can be wall-mounted. Shipping is free. Buy Now at",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "651638decabe3809",
+      "title": "Finish Ultimate Quantum Dishwasher Pods 70-Count for $12 via Sub. & Save + free shipping w/ Prime",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Finish-Ultimate-Quantum-Dishwasher-Pods-70-Count-for-12-via-Sub-Save-free-shipping-w-Prime/22522290.html?iref=rss",
+      "details": "At Amazon, clip the on-page coupon and check out with Subscribe & Save to get this Finish Ultimate Quantum Dishwasher Pods 70-Count for $12. It's the best deal we could find by $12. Shipping is free for Prime members. Buy Now at Amazon",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "dcf53de1824a1d6a",
+      "title": "Kohl's Last-Minute Holiday Savings Blitz Sale: Up to 50% off + extra 25% off + free shipping w/ $49",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Kohls-Last-Minute-Holiday-Savings-Blitz-Sale-Up-to-50-off-extra-25-off-free-shipping-w-49/22515831.html?iref=rss",
+      "details": "With promo code \"TAKE25OFF\", you can take an extra 25% off lots of last-minute gifts at Kohl's right now. It stacks with existing discounts, including holiday decor and kitchen appliances already up to 50% off, and pajamas at 60% off. Boots and sweaters start ",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "a63fc91516dde5e5",
+      "title": "Walmart Outlet Clearance at eBay: Up to 70% off + extra 8% off + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Walmart-Outlet-Clearance-at-eBay-Up-to-70-off-extra-8-off-free-shipping/22522289.html?iref=rss",
+      "details": "Here you'll find a large selection of clearance tech, home items, and more discounted by up to 70% off. Even better, use promo code \"VIPDEC2026SAVE8\" to get an extra 8% off. Shipping is free. Deal ends January 3. Shop Now at eBay",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "feeb45045b5c5e5c",
+      "title": "Samsung S85H 77\" 4K 120Hz OLED TV for $1,468 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Samsung-S85-H-77-4-K-120-Hz-OLED-TV-for-1-468-free-shipping/22522288.html?iref=rss",
+      "details": "This Samsung S85H 77\" 4K OLED TV is $1,468, down from $2,198. That's a new all-time low at Amazon, $30 below the previous low. It has a 120Hz refresh rate, HDR10+ support, and a Game Mode setting, plus WiFi and Bluetooth. Shipping is free. Buy Now at Amazon Fe",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "d8617f63524c4a74",
+      "title": "Self-Adhesive 3D Acoustic Wall Panels 12-Pack for $40 + free shipping",
+      "source": "DealNews Latest",
+      "url": "https://www.dealnews.com/Self-Adhesive-3-D-Acoustic-Wall-Panels-12-Pack-for-40-free-shipping/22522273.html?iref=rss",
+      "details": "This 12-pack of self-adhesive acoustic wall panels is $40, down from $80. That's the all-time low at Amazon. Each panel is 16\" x 12\" and 0.4\" thick, with a striped polyester felt design and peel-and-stick backing. Shipping is free. Buy Now at Amazon Features 1",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -291,14 +611,6 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "80c4bcfe8559287c",
-      "title": "Ulti-Charge 4-Port Quick USB-C Charger for $13 + free shipping w/ Prime",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/products/Freeze2-Trim/20-12-2026-Ulti-Charger-4-Ports-Quick-USBC-Charger-Boltz-Pro-Fast-Charging-Block/573984.html?iref=rss",
-      "details": "Handy for households juggling multiple phones and tablets, since the four ports let everyone charge at once instead of fighting over outlets, and it's currently $4 off the $17 list price. Buy Now at Amazon Features Charge four devices simultaneously Quick Char",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
       "id": "6c537b4f42615fb5",
       "title": "Magic Kick Hover Soccer Ball for $15 + free shipping w/ Prime",
       "source": "DealNews Latest",
@@ -307,27 +619,11 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "db6ead7db53c4345",
-      "title": "Unlocked Samsung Galaxy Z Fold8 Foldable Smartphone for From $1,025 w/ trade-in + free shipping",
+      "id": "80c4bcfe8559287c",
+      "title": "Ulti-Charge 4-Port Quick USB-C Charger for $13 + free shipping w/ Prime",
       "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Unlocked-Samsung-Galaxy-Z-Fold8-Foldable-Smartphone-for-From-1-025-w-trade-in-free-shipping/22485672.html?iref=rss",
-      "details": "Samsung takes $300 off the unlocked Galaxy Z Fold8 without a trade-in, while trade-in credit goes up to $800. Plus, promo code \"PAYPAL75\" takes another $75 off when you pay via PayPal. That drops starting prices as low as $1,024.99. It ships for free. You can ",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "7438fa94639f52be",
-      "title": "Dell Holiday Laptop Deals: Up to 40% off + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Dell-Holiday-Laptop-Deals-Up-to-40-off-free-shipping/22473310.html?iref=rss",
-      "details": "Dell takes up to 40% off laptops during its holiday sale. Shipping is free. Order by December 22nd at 3pm ET for holiday delivery. Shop Now at Dell Technologies",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "e97fb6aeccb51aab",
-      "title": "UGG Holiday Deals: Up to 50% off + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/UGG-Holiday-Deals-Up-to-50-off-free-shipping/22467146.html?iref=rss",
-      "details": "UGG is marking down women's, men's, and kids' footwear in its sale section. Women's Tasman II slippers are $89.99, down from $130. Women's Lowmel sneakers are $99.99, down from $150. Sale-exclusive styles include the Women's Short Bailey DuaBow boot at $109.99",
+      "url": "https://www.dealnews.com/products/Freeze2-Trim/20-12-2026-Ulti-Charger-4-Ports-Quick-USBC-Charger-Boltz-Pro-Fast-Charging-Block/573984.html?iref=rss",
+      "details": "Handy for households juggling multiple phones and tablets, since the four ports let everyone charge at once instead of fighting over outlets, and it's currently $4 off the $17 list price. Buy Now at Amazon Features Charge four devices simultaneously Quick Char",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -355,11 +651,11 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "d52a78b0429e04c1",
-      "title": "Dell DC15250 Core i5 15.6\" Touch Laptop for $449 + free shipping",
+      "id": "d2f09723625d0659",
+      "title": "lululemon We Made Too Much Specials: Up to 78% off + free shipping",
       "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Dell-DC15250-Core-i5-15-6-Touch-Laptop-for-449-free-shipping/22438148.html?iref=rss",
-      "details": "This Dell DC15250 laptop is $401 off at Walmart, where it's marked as a Rollback. A 512GB solid-state drive and a Full HD touchscreen come with the Core i5 model. Shipping is free on this order, too. Buy Now at Walmart Features 13th Generation Intel Core i5-13",
+      "url": "https://www.dealnews.com/lululemon-We-Made-Too-Much-Specials-Up-to-78-off-free-shipping/22512352.html?iref=rss",
+      "details": "Shop hundreds of lululemon's clothing and accessories with lowered prices in their specials section, and new items added every Thursday. Men's clothing starts at just $19, and women's is also from $19. Everything ships for free, too. Order by December 21 at 11",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -371,275 +667,187 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "dfd7e7364ff0172e",
-      "title": "Best Buy Last-Minute Cell Phone Deals: Up to $1,200 off + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Best-Buy-Last-Minute-Cell-Phone-Deals-Up-to-1-200-off-free-shipping/22519612.html?iref=rss",
-      "details": "As part of its Last-Minute Sale, Best Buy is taking up to $1,200 off iPhone 18 Pro and iPhone Duo models with qualified activation and trade-in, plus up to $300 off select Samsung Galaxy phones. The unlocked Google Pixel 11 Pro 512GB is $869, down from $1,219.",
+      "id": "413ef6a15c52fc2c",
+      "title": "Old El Paso 9oz Creamy Queso Taco Sauce (2-Pack) $3.80",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0D14YJVN8/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&th=1",
+      "details": "Old El Paso 9oz Creamy Queso Taco Sauce (2-Pack) $3.80",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "5604ac201b87d880",
-      "title": "Eridanus Tucson 1-Piece Toilet w/ Heated Seat & Bidet for $350 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Eridanus-Tucson-1-Piece-Toilet-w-Heated-Seat-Bidet-for-350-free-shipping/22519611.html?iref=rss",
-      "details": "At Lowe's, this Eridanus Tucson bidet toilet is $20 off through December 23. It has automatic flush, a heated seat, a warm air dryer, and a wireless remote, and Lowe's lists it as at least 20% more efficient than standard models. Shipping is free, too. Buy Now",
+      "id": "9972adaf1824d802",
+      "title": "MelodySusie Cordless UV/LED Nail Lamp for Gel Polish $4.99",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0F8MQPBCM/ref=ox_sc_act_title_1?smid=A24IL96TV4XLBY&th=1",
+      "details": "MelodySusie Cordless UV/LED Nail Lamp for Gel Polish $4.99",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "2babd46e3f31b832",
-      "title": "LEGO Holiday Deals at Walmart: Up to 66% off + free shipping w/ $35",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/LEGO-Holiday-Deals-at-Walmart-Up-to-66-off-free-shipping-w-35/22519362.html?iref=rss",
-      "details": "Walmart has LEGO building sets marked down by up to 66%, with the Fortnite Tomatohead at $9 and the Star Wars Clone Shock Trooper Mech at $10. Shipping is free on most orders over $35 with most still expected to arrive in time for Christmas; free pickup is ava",
+      "id": "efa2b1eb6093e0ef",
+      "title": "TUMS Assorted Berries Heartburn Relief Antacid Chewable Tablets (72-Count) $3.62",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B000UWLOUI/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&th=1",
+      "details": "TUMS Assorted Berries Heartburn Relief Antacid Chewable Tablets (72-Count) $3.62",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "bf83e6612605f1da",
-      "title": "YETI Tundra 45 Hard Cooler for $211 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/YETI-Tundra-45-Hard-Cooler-for-211-free-shipping/22519594.html?iref=rss",
-      "details": "At Amazon, the YETI Tundra 45 hard cooler is now just $211 in Pace Purple. That's $124 cheaper than what you'd pay for this cooler in other colors and $80 below its 90-day average price. The cooler holds 26 cans with ice and has up to 3\" of foam insulation and",
+      "id": "285f35449189f747",
+      "title": "8Bitdo Micro Bluetooth Gamepad Pocket-Sized Mini Controller $15.99",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0CDG5HCCH/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&th=1",
+      "details": "8Bitdo Micro Bluetooth Gamepad Pocket-Sized Mini Controller $15.99",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "7f13910dda2ecae7",
-      "title": "Foot Locker Men's Holiday Sale for Up to 60% off + extra 20% to 25% off over $100 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Foot-Locker-Mens-Holiday-Sale-for-Up-to-60-off-extra-20-to-25-off-over-100-free-shipping/22519579.html?iref=rss",
-      "details": "Foot Locker has dropped two new promo codes that you can use on shoes in this section. The coupon \"GIFTS20\" takes an extra 20% off orders over $100, while \"GIFTS25\" takes 25% off over $200. The codes apply to new styles, as well as sale shoes already marked at",
+      "id": "f414601be0756897",
+      "title": "National Tree Company 6' Pre-Lit Flocked Acacia Slim Christmas Tree $39.41",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0BKB4JT91/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&th=1",
+      "details": "National Tree Company 6' Pre-Lit Flocked Acacia Slim Christmas Tree $39.41",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "51f3d948258b8f96",
-      "title": "Ozark Trail Women's Asymmetrical Zip Rain Jacket for $14 + free shipping w/ $35",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Ozark-Trail-Womens-Asymmetrical-Zip-Rain-Jacket-for-14-free-shipping-w-35/22519578.html?iref=rss",
-      "details": "At Walmart, this Ozark Trail rain jacket is down to just $14 in Black Soot. That's half its normal price and $3 cheaper than what you'd pay for any other color. Shipping adds $6.99 or is free over $35. Pickup is available either. Buy Now at Walmart Features Wa",
+      "id": "9741fb6651d3ba45",
+      "title": "Wegear 45W GaN USB-C Phone Charger Block (2-Pack) $11.99",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0H3YRXCBN/ref=ox_sc_act_title_1?smid=A3GCS82NQ4ID6T&psc=1",
+      "details": "Wegear 45W GaN USB-C Phone Charger Block (2-Pack) $11.99",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "459f3fbdbd45f9d7",
-      "title": "Elmer's Eclipse Slime Kit w/ Glue & Activators for $11 + free shipping w/ Prime",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Elmers-Eclipse-Slime-Kit-w-Glue-Activators-for-11-free-shipping-w-Prime/22519561.html?iref=rss",
-      "details": "This Elmer's Eclipse slime kit has dropped to less than half price at Amazon, as part of the store's Super Saturday Sale . That's an all-time low. The kit includes cosmic glue, purple glitter glue, and two slime activators. Shipping is free for Prime members a",
+      "id": "b1ab815d99ade11d",
+      "title": "PetWarm Leopard Orange Dog Spay Recovery Suit $9.59",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0CJVJV51B/ref=ox_sc_act_title_1?smid=A2CTUAGEQ5SQ54&th=1",
+      "details": "PetWarm Leopard Orange Dog Spay Recovery Suit $9.59",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "d5f37e0335341b2e",
-      "title": "Silent Hill: Townfall Day One Edition for PlayStation 5 for $23 + free shipping w/ Prime",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Silent-Hill-Townfall-Day-One-Edition-for-Play-Station-5-for-23-free-shipping-w-Prime/22519560.html?iref=rss",
-      "details": "This Silent Hill: Townfall Day One Edition for PlayStation 5 is less than half price right now at Amazon. It's $23, which is the best deal we've ever seen. The game is a first-person psychological horror story set in Scotland in 1996. Shipping is free for Prim",
+      "id": "db5793695a89f786",
+      "title": "Hopopro Dual Nozzle Bidet Attachment for Toilet $29.99",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0HFGQPJQD/ref=ox_sc_act_title_1?smid=A2EWTPD1RZHPDU&th=1",
+      "details": "Hopopro Dual Nozzle Bidet Attachment for Toilet $29.99",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "8c0b9243e24d4e99",
-      "title": "The North Face Vault Everyday Laptop Backpack for $40 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/The-North-Face-Vault-Everyday-Laptop-Backpack-for-40-free-shipping/22516074.html?iref=rss",
-      "details": "This North Face Vault Everyday Laptop Backpack is $40 at Amazon, down from $70. That matches its all-time low there and is $30 less than what you'd pay elsewhere. Shipping is free. Buy Now at Amazon Features 27-liter main compartment with a padded laptop sleev",
+      "id": "dc5878d0b6ef24bd",
+      "title": "Novsight H11 4800-Lumens LED Light Bulbs (2-Pack) $12.99",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0FC1R7LWJ/ref=ox_sc_act_title_1?smid=A23INQHL5LJ9IS&th=1",
+      "details": "Novsight H11 4800-Lumens LED Light Bulbs (2-Pack) $12.99",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "ba751d4adec0aa94",
-      "title": "RVshare RV Rental Deals for $100 off RV rentals of $600+ + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/RVshare-RV-Rental-Deals-for-100-off-RV-rentals-of-600-free-shipping/22477011.html?iref=rss",
-      "details": "Save $100 on RV bookings of $600 or more with code \"NEWYEAR100\". This deal ends January 3, 2027. Buy Now at RVshare Features RVshare is a peer to peer RV Marketplace. Promo codes apply to the rental price only – this does not include taxes, fees, upgrades, del",
+      "id": "be3f92081d2d8b3d",
+      "title": "Amazon Basics 20W 1-Port PD 3.1 USB-C Nano GaN Wall Charger $8.01",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0DBPRTG9H/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&psc=1",
+      "details": "Amazon Basics 20W 1-Port PD 3.1 USB-C Nano GaN Wall Charger $8.01",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "526fe84140c376bc",
-      "title": "New Balance Men's 2002R Shoes for $58 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/New-Balance-Mens-2002-R-Shoes-for-58-free-shipping/22519559.html?iref=rss",
-      "details": "Dick's Sporting Goods has these New Balance 2002R men's shoes at $58. That's a great price, almost a third of their original. You'll get them at this price in Graphite / Double Bubble. Shipping is free for Scorecard members, too (it's free to join); if you wan",
+      "id": "6a51adfc54ef929a",
+      "title": "Saliwa 55\"x27\" Solid Wood Frame Full Length Mirror $69.99",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0H113HXDJ/ref=ox_sc_act_title_1?smid=ACUXT274DWVBC&psc=1",
+      "details": "Saliwa 55\"x27\" Solid Wood Frame Full Length Mirror $69.99",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "a50a23067319c251",
-      "title": "Streamlight PocketMate 325-Lumen USB Rechargeable Clip-On Flashlight for $18 + free shipping w/ Prime",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/products/Streamlight/Streamlight-Pocket-Mate-325-Lumen-USB-Rechargeable-Clip-On-Flashlight/574385.html?iref=rss",
-      "details": "At Amazon, this Streamlight PocketMate flashlight has dropped to $18, down from $26. That's an all-time low price. It puts out up to 325 lumens, charges over micro-USB, and weighs 0.5 oz. with a built-in clip. We've pictured the Streamlight 73300 PocketMate. S",
+      "id": "28974df462c114a6",
+      "title": "Fanttik B11 Pro Max 150,000rpm Electric Air Duster $59.99",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0GLDY9SXR/ref=ox_sc_act_title_1?smid=A30MIYRTO6RN4I&th=1",
+      "details": "Fanttik B11 Pro Max 150,000rpm Electric Air Duster $59.99",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "b8ea21f97fa46785",
-      "title": "Amazon Pet Supplies Sale: Extra 35% off w/ Sub & Save + free shipping w/ Prime",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Amazon-Pet-Supplies-Sale-Extra-35-off-w-Sub-Save-free-shipping-w-Prime/22519540.html?iref=rss",
-      "details": "Amazon is taking an extra 35% off pet care and pet cleaning items from Glad for Pets, Arm & Hammer, Wet Ones, Fresh Step, and Burt's Bees when you check out via Subscribe & Save. Products range from puppy pads and dog poop bags to dental kits, shampoos, and ca",
+      "id": "ccf8eea4e9a49819",
+      "title": "Tenmiro Christmas Tree Topper Exquisite Pink Glitter Bowknot $9.99",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0H8S5RFV1/ref=ox_sc_act_title_1?smid=A3MIDPQIORIGQW&psc=1",
+      "details": "Tenmiro Christmas Tree Topper Exquisite Pink Glitter Bowknot $9.99",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "178315d846bb0c1f",
-      "title": "Nike Men's Burrow Slippers for $31 + free shipping w/ $50",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Nike-Mens-Burrow-Slippers-for-31-free-shipping-w-50/22519537.html?iref=rss",
-      "details": "These Nike Burrow men's slippers are $31 with promo code \"FINISH\", down from $60. That's $55 below the all-time low from any seller on Amazon. They have a fleece-like lining and a foam sole with a grippy tread pattern. Shipping is free over $50 for Nike member",
+      "id": "adee66b2e50c75b5",
+      "title": "KitchenAid Artisan KSM150PS 5Qt Tilt Head Stand Mixer $349.00",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B07QHQ8CD3/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&th=1",
+      "details": "KitchenAid Artisan KSM150PS 5Qt Tilt Head Stand Mixer $349.00",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "73b78a99e4cbf161",
-      "title": "Nike Men's Kobe Offcourt Slides for $17 + free shipping w/ $50",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Nike-Mens-Kobe-Offcourt-Slides-for-17-free-shipping-w-50/22519524.html?iref=rss",
-      "details": "These Nike Men's Kobe Offcourt Slides are $17 with promo code \"FINISH\", down from $44. That's a new all-time low on Amazon, $19 under the previous lowest price there. They have dual-layered foam and a soft-lined strap, and they run small, so Nike suggests orde",
+      "id": "6a734a00ec12a156",
+      "title": "Boofa 107\" L-Shaped Boneless Sectional Couch with Storage $399.99",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0H36B487C/ref=ox_sc_act_title_1?smid=A17TUP2M4T3RH1&th=1",
+      "details": "Boofa 107\" L-Shaped Boneless Sectional Couch with Storage $399.99",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "c9152b60495da98c",
-      "title": "Hurricane Glass Candle Holders 10-Pack for $27 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Hurricane-Glass-Candle-Holders-10-Pack-for-27-free-shipping/22519523.html?iref=rss",
-      "details": "These multi-packs work well if you go through items quickly and want to stock up rather than reorder constantly. Clip the on-page coupon and apply coupon code \"0ZQU62SS\" for a savings of $73. The 20-Pack is also available for $60 after the clip coupon and code",
+      "id": "1455f855d93ce49f",
+      "title": "Astercook Stainless Steel Kitchen Knife Set (15-Pieces) with Built-in Sharpener $31.99",
+      "source": "TechBargains",
+      "url": "https://www.walmart.com/ip/seort/9789509717",
+      "details": "Astercook Stainless Steel Kitchen Knife Set (15-Pieces) with Built-in Sharpener $31.99",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "fdd655e9aaedf912",
-      "title": "Costco 1-Year Gold Star Membership for $65 w/ $45 Costco Shop Card + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Costco-1-Year-Gold-Star-Membership-for-65-w-45-Costco-Shop-Card-free-shipping/22519337.html?iref=rss",
-      "details": "Join Costco as a new Gold Star member for $65, then be sure to enroll in auto renewal of your annual membership, and you'll receive a $45 Digital Costco Shop Card for free via the promo code \"NEWMBR26\". Note that this offer is only valid for new members or tho",
+      "id": "1f6525e52ef75f73",
+      "title": "Kinganc Nylon Loop Replacement Strap for Hume Band 2.0 $5.18",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0HFBTSSZG/ref=ox_sc_act_title_1?smid=A2MEETSUST82P0&th=1",
+      "details": "Kinganc Nylon Loop Replacement Strap for Hume Band 2.0 $5.18",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "182acf643f1c029a",
-      "title": "Lowe's Bathroom Deals: Up to 45% off + free shipping w/ $25",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Lowes-Bathroom-Deals-Up-to-45-off-free-shipping-w-25/22505555.html?iref=rss",
-      "details": "Lowe's is discounting bathroom toilets, vanities, and sink faucets from brands including Kohler, American Standard, Moen, and allen + roth. We've pictured the Kohler Elliston Elongated WaterSense Toilet for $199 ($70 off). MyLowe's Rewards members get free shi",
+      "id": "de1e4c0bd86e97bc",
+      "title": "LEGO Botanicals Chrysanthemum Building Set (10368, 278-Pieces) $23.96",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0CV2KSL3V/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&psc=1",
+      "details": "LEGO Botanicals Chrysanthemum Building Set (10368, 278-Pieces) $23.96",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "13ed7b9ca22b5ded",
-      "title": "Lowe's Holiday Top Sellers: Up to 57% off + free shipping w/ $25",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Lowes-Holiday-Top-Sellers-Up-to-57-off-free-shipping-w-25/22516320.html?iref=rss",
-      "details": "Lowe's has tools, cordless vacuums, and flooring in its holiday top sellers, including a Craftsman 242-piece mechanics tool set at $99, down from $229. Dyson cordless pet stick vacuums start at $300, and a DeWalt 20-volt 5 Ah battery and charger 2-pack is $199",
+      "id": "11ba002c4cfde415",
+      "title": "Macy's Daily Deals: Up to 70% off Skincare, Shoes, Vacuum Cleaners, More",
+      "source": "TechBargains",
+      "url": "https://www.macys.com/shop/sale/today-only-flash-sale/today-only-home-flash-sale?id=341235",
+      "details": "Macy's Daily Deals: Up to 70% off Skincare, Shoes, Vacuum Cleaners, More",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "575c032ce4039580",
-      "title": "Lowe's Power Tools & Accessories Sale: Up to 58% off + free shipping w/ $25",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Lowes-Power-Tools-Accessories-Sale-Up-to-58-off-free-shipping-w-25/22516305.html?iref=rss",
-      "details": "Lowe's has Kobalt, DeWalt, Bosch, Craftsman, and Skil tools and accessories on sale, including a Kobalt 24V 1/2\" brushless impact wrench kit with a 4Ah battery and charger at $149, down from $289. Bosch's 4V 1/4\" cordless screwdriver is $25 (pictured, $35 off)",
+      "id": "a27657230eb88a79",
+      "title": "MakeFit 12'' Filtered Dual Rain Shower Head with Detachable Handheld Wand $42.99",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0FZH463CQ/ref=ox_sc_act_title_1?smid=A1QHFSSGA8LJ3M&th=1",
+      "details": "MakeFit 12'' Filtered Dual Rain Shower Head with Detachable Handheld Wand $42.99",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "d4434609ffe44c3f",
-      "title": "Spyder Black Series Bi-Metal 12\" Reciprocating Saw Blade 3-Piece Set for $5 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/products/Spyder/Spyder-Black-Series-Bi-Metal-12-Reciprocating-Saw-Blade-3-Piece-Set/571732.html?iref=rss",
-      "details": "Lowe's offers the Spyder Black Series Bi-Metal 12\" Reciprocating Saw Blade 3-Piece Set for $4.98. That's a $16 low. MyLowe's Rewards members get free shipping (it's free to join). Deal ends December 30th. Buy Now at Lowe's",
+      "id": "3428b781e0d3353f",
+      "title": "eBay Daily Deals: Up to 75% off Electronics, Beauty, Home and More",
+      "source": "TechBargains",
+      "url": "https://www.ebay.com/deals",
+      "details": "eBay Daily Deals: Up to 75% off Electronics, Beauty, Home and More",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "6e75550202f157c0",
-      "title": "DeWalt Elite Series 100-Piece 1/4\" Impact Driver Bit Set for $35 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/products/De-Walt/De-Walt-Elite-Series-100-Piece-1-4-Impact-Driver-Bit-Set/571731.html?iref=rss",
-      "details": "Lowe's offers the DeWalt Elite Series 100-Piece 1/4\" Impact Driver Bit Set for $34.98. That's a $15 low. Shipping is free. Deal ends January 6th. Buy Now at Lowe's",
+      "id": "857205cd0db02be0",
+      "title": "Home Depot Deal of the Day: Up to 60% off Massage Chairs, Home Furniture, Saunas & More",
+      "source": "TechBargains",
+      "url": "https://www.homedepot.com/daily-deals?cm_sp=vanity-_-SpecialBuy/SpecialBuyOfTheDay-_-FEB26",
+      "details": "Home Depot Deal of the Day: Up to 60% off Massage Chairs, Home Furniture, Saunas & More",
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "0c15a6c62e43a213",
-      "title": "Lowe's Ladder Deals: Up to $100 off + free shipping w/ $25",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Lowes-Ladder-Deals-Up-to-100-off-free-shipping-w-25/22493271.html?iref=rss",
-      "details": "Lowe's has Werner and Little Giant ladders discounted, including the Little Giant Multi M22 telescoping multi-position ladder at $189, down from $289. Werner step ladders in the mix include a 4-ft. fiberglass FS200 at $49 and a 6-ft. aluminum 360 at $69. MyLow",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "ee4bd585d133f1e6",
-      "title": "Amazon Music Unlimited 3-Month Trial: Free for 3 months + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Amazon-Music-Unlimited-3-Month-Trial-Free-for-3-months-free-shipping/22516134.html?iref=rss",
-      "details": "New Amazon Music Unlimited subscribers pay $0 for the first 3 months, then the plan auto-renews at $12 per month until canceled. The subscription covers 100 million ad-free songs, offline downloads, and one Audible audiobook each month. The offer runs until Ja",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "c7a016cabdc58c82",
-      "title": "Project Source 12V Cordless Tool Deals at Lowe's: Up to 60% off + free shipping w/ $25",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Project-Source-12-V-Cordless-Tool-Deals-at-Lowes-Up-to-60-off-free-shipping-w-25/22519490.html?iref=rss",
-      "details": "Lowe's has Project Source 12V cordless tools starting at $10 for a 2Ah lithium-ion battery as one of their daily deals. A 3-tool combo kit is $40, and a brushless drill with a battery and charger is $20. The lineup also includes an impact driver, jobsite blowe",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "426610f7430fc1b5",
-      "title": "Lowe's Daily Deals: Deals on toilets, Bosch tools, tool storage, more + free shipping w/ $25",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Lowes-Daily-Deals-Deals-on-toilets-Bosch-tools-tool-storage-more-free-shipping-w-25/22519474.html?iref=rss",
-      "details": "Lowe's is taking up to $600 off select shower doors as one of their daily deals; Toilets, inverter generators, Bosch power tools, and Kobalt tool storage are in the mix too, with the Kobalt 4-drawer rolling tool cabinet at $199. MyLowe's Rewards members get fr",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "2d19ffc56b25333c",
-      "title": "DeWalt XTreme 12V Brushless 5-3/8\" Circular Saw + Free Battery 2-Pack + Charger for $129 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/products/De-Walt/DEWALT-XTREME-12-V-MAX-BRUSHLESS-5-3-8-CIRCULAR-SAW-Tool-Only-DCS512-B/433161.html?iref=rss",
-      "details": "Today only as one of Lowe's Daily Deals, this DeWalt Xtreme 12-volt Max circular saw is $129 at Lowe's, down from $169. It comes with the DeWalt 3Ah and 5Ah Battery 2-Pack with Charger for free (the 1-Pack battery is also an option). MyLowe's Rewards members g",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "92d0f8519f1097f5",
-      "title": "Vaseline 6.8-oz. Sunlit Glow Shimmering Body Oil for $2.50 w/ Sub & Save + free shipping w/ Prime",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Vaseline-6-8-oz-Sunlit-Glow-Shimmering-Body-Oil-for-2-50-w-Sub-Save-free-shipping-w-Prime/22519457.html?iref=rss",
-      "details": "You can get a great price on a bottle of Vaseline's Sunlit Glow Body Oil right now at Amazon. Clip the $2 coupon on the product page, choose Subscribe & Save, clip the second, 40% off coupon, and then check out with Subscribe & Save. That brings the bottle to ",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "53fe2f606857cd7c",
-      "title": "Amazon Super Saturday Top 50 Deals: Up to 50% off + free shipping w/ Prime",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Amazon-Super-Saturday-Top-50-Deals-Up-to-50-off-free-shipping-w-Prime/22519456.html?iref=rss",
-      "details": "You'll find the 50 most popular deals from Amazon's Super Saturday Sale in this section. It includes tech from Samsung, Bose, Google, and JBL alongside kitchen and home items from Lodge, Shark, and Silonn. The Samsung Galaxy Tab S10 FE tablet is $350, and the ",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "71389aa06164c75a",
-      "title": "Premiere Live Sale on eBay Live for Deals from $1",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/Premiere-Live-Sale-on-eBay-Live-for-Deals-from-1/22519360.html?iref=rss",
-      "details": "eBay Live's Premiere Live Sale features dozens of livestream auctions, many with bidding that starts at just a. buck. Streams cover Pokémon and One Piece card rips, MLB and NFL box breaks, graded comics, and signed memorabilia. Fashion and gift sellers are inc",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "7dff7cd561d33690",
-      "title": "The North Face Jester 28L Everyday Laptop Backpack for $40 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/The-North-Face-Jester-28-L-Everyday-Laptop-Backpack-for-40-free-shipping/22519455.html?iref=rss",
-      "details": "The North Face Jester backpack is 55% off at Amazon right now. The $40 price is $2 less than what we saw a few weeks ago and is an all-time low at Amazon. It holds 28 liters and has a padded sleeve for laptops up to 16\". Shipping is free and it will arrive in ",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "afc1860c77c44a60",
-      "title": "Anker USB C 715 Nano II 65W Fast Compact Foldable Charger for $21 + free shipping w/ Prime",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/products/Anker/Anker-USB-C-715-Nano-II-65-W-Fast-Compact-Foldable-Charger/350765.html?iref=rss",
-      "details": "At Amazon, this Anker Nano II 65W charger is $21 right now. That's the best price we've ever seen for this charger and a $9 drop. It weighs 3.5 oz. and has a foldable plug, and it works with iPhones, Samsung phones, and USB-C laptops such as the MacBook Air. A",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "3616465a8b47ef7e",
-      "title": "The North Face Borealis 17.5L Convertible Backpack for $40 + free shipping",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/The-North-Face-Borealis-17-5-L-Convertible-Backpack-for-40-free-shipping/22519453.html?iref=rss",
-      "details": "The North Face Borealis Convertible Pack is just $40 right now at Amazon. That's another $9 drop since last week and the best deal we've ever seen for this bag. It switches between a hip pack and a 17.5-liter backpack. Shipping is free and it'll arrive in time",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "aa6266eef8b73079",
-      "title": "WeShare Health Nonprofit Healthcare Sharing Membership: Up to 60% off + $149 off",
-      "source": "DealNews Latest",
-      "url": "https://www.dealnews.com/We-Share-Health-Nonprofit-Healthcare-Sharing-Membership-Up-to-60-off-149-off/22516014.html?iref=rss",
-      "details": "WeShare Health, a nonprofit Christian alternative to traditional health insurance, costs up to 60% less and offers access to a nationwide PPO network, unlimited telehealth and more. Plus, use code \"SANTADEAL\" to waive the $149 application fee through December ",
+      "id": "f71a7f92bb96a123",
+      "title": "Woot! Daily Deals: Up to 80% off Shoes, Guitars, Logitech Gaming, Accessories & More",
+      "source": "TechBargains",
+      "url": "https://www.woot.com/",
+      "details": "Woot! Daily Deals: Up to 80% off Shoes, Guitars, Logitech Gaming, Accessories & More",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -728,6 +936,14 @@
       "source": "TechBargains",
       "url": "https://www.amazon.com/gp/product/B0GR1493ZV/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&psc=1",
       "details": "Apple MacBook Air 13.6\" M5 Chip 10-Core CPU 8-Core GPU 2560x1664 Laptop (16GB/512GB) $999",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
+      "id": "8ce4091db67484dc",
+      "title": "Swisswell Short Sleeve Lightweight Mesh Casual Polo Shirt with Pocket $9.49",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0BQMDBFPY/ref=ox_sc_act_title_1?smid=AHXG8L4FAI30W&psc=1",
+      "details": "Swisswell Short Sleeve Lightweight Mesh Casual Polo Shirt with Pocket $9.49",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -947,6 +1163,14 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
+      "id": "22951501a2a19e35",
+      "title": "TapeZilla 1\" x 60 Yards Yellow Painters Tape / Masking Tape (6-Pack) $9.99",
+      "source": "TechBargains",
+      "url": "https://www.amazon.com/gp/product/B0GY54QGKB/ref=ox_sc_act_title_1?smid=A15UHNM1MQJ9HA&psc=1",
+      "details": "TapeZilla 1\" x 60 Yards Yellow Painters Tape / Masking Tape (6-Pack) $9.99",
+      "status": "needs_official_retailer_price_pair"
+    },
+    {
       "id": "c26f6629ba173bb0",
       "title": "Buluwans Transformable Fidget Spinner (4-Pack) $5.99",
       "source": "TechBargains",
@@ -1011,14 +1235,6 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "290cfd3ee5e9159f",
-      "title": "AstroAI H2 Pro Dual Power Supply Cordless Portable Tire Inflator $21.99",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B0GGGTLJ9F/ref=ox_sc_act_title_1?smid=A2NOFZGOKNP3PJ&th=1",
-      "details": "AstroAI H2 Pro Dual Power Supply Cordless Portable Tire Inflator $21.99",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
       "id": "28c03f9a2c8eddb2",
       "title": "Microsoft Office 2024 Professional Lifetime License (3-PCs, Windows, Digital Delivery) $16.00",
       "source": "TechBargains",
@@ -1072,14 +1288,6 @@
       "source": "TechBargains",
       "url": "https://digitalkeysbox.com/products/microsoft-office-professional-2024-for-windows-and-windows-11-pro/",
       "details": "Microsoft Windows 11 Pro + Office Professional 2024 Software Key Bundle $12.99",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "3428b781e0d3353f",
-      "title": "eBay Daily Deals: Up to 75% off Electronics, Beauty, Home and More",
-      "source": "TechBargains",
-      "url": "https://www.ebay.com/deals",
-      "details": "eBay Daily Deals: Up to 75% off Electronics, Beauty, Home and More",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -1184,22 +1392,6 @@
       "source": "TechBargains",
       "url": "https://www.amazon.com/gp/product/B0GHMW91PL/ref=ox_sc_act_title_1?smid=A1OBWXECI12K7K&psc=1",
       "details": "Royal Choice 16\"x23\"x5\" Cooling Memory Foam Pillow with Washable Cover $19.97",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "295c4ad2c254953e",
-      "title": "Curiosity Stream Standard Plan: Lifetime Subscription $120.00",
-      "source": "TechBargains",
-      "url": "https://www.stacksocial.com/sales/curiosity-stream-standard-plan-lifetime-subscription",
-      "details": "Curiosity Stream Standard Plan: Lifetime Subscription $120.00",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "f71a7f92bb96a123",
-      "title": "Woot! Daily Deals: Up to 80% off Apple iPads & MacBooks, Willow Tree Figurines, Sandisk SSDs & More",
-      "source": "TechBargains",
-      "url": "https://www.woot.com/",
-      "details": "Woot! Daily Deals: Up to 80% off Apple iPads & MacBooks, Willow Tree Figurines, Sandisk SSDs & More",
       "status": "needs_official_retailer_price_pair"
     },
     {
@@ -1611,22 +1803,6 @@
       "status": "needs_official_retailer_price_pair"
     },
     {
-      "id": "11ba002c4cfde415",
-      "title": "Macy's Daily Deals: Up to 70% off Beauty, Skincare, Jewelry, More",
-      "source": "TechBargains",
-      "url": "https://www.macys.com/shop/sale/today-only-flash-sale/today-only-home-flash-sale?id=341235",
-      "details": "Macy's Daily Deals: Up to 70% off Beauty, Skincare, Jewelry, More",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "857205cd0db02be0",
-      "title": "Home Depot Deal of the Day: Up to 55% off Power Tools, Hand Tools, Workwear, Accessories & More",
-      "source": "TechBargains",
-      "url": "https://www.homedepot.com/daily-deals?cm_sp=vanity-_-SpecialBuy/SpecialBuyOfTheDay-_-FEB26",
-      "details": "Home Depot Deal of the Day: Up to 55% off Power Tools, Hand Tools, Workwear, Accessories & More",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
       "id": "0b7b555789fb10e6",
       "title": "KJroom Butterfly Cervical Memory Foam Pillow with Heat, Vibration $32.99",
       "source": "TechBargains",
@@ -1688,158 +1864,6 @@
       "source": "TechBargains",
       "url": "https://www.amazon.com/gp/product/B0FGJFLDHF/ref=ox_sc_act_image_1?smid=ATVPDKIKX0DER&th=1",
       "details": "Zojirushi GoCafe 32oz Insulated Mug $29.99",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "07c92f43410f98a0",
-      "title": "Superdanny 8-in-1 3' Short Extension Cord with Multiple Outlets $9.98",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B0GVF12YHQ/ref=ox_sc_act_image_1?smid=A11TDRH8E5PGE4&th=1",
-      "details": "Superdanny 8-in-1 3' Short Extension Cord with Multiple Outlets $9.98",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "775e7160e60c66fe",
-      "title": "Ferietelf Foldable GPS Quadcopter with Camera $39.99",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B0HK7SPT45/ref=ox_sc_act_image_1?smid=AL7J51CU8L231&th=1",
-      "details": "Ferietelf Foldable GPS Quadcopter with Camera $39.99",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "e3c0ce666701e983",
-      "title": "The Wall Street Journal Sale: $2/Week for 12-Months Digital Subscription",
-      "source": "TechBargains",
-      "url": "https://www.dpbolvw.net/click-7511556-12348616",
-      "details": "The Wall Street Journal Sale: $2/Week for 12-Months Digital Subscription",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "bae47dd53c9e78d0",
-      "title": "Kamrui Pinova P2 Intel Core 3 304 AI Mini Desktop $339.99",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B0DGG95PQN/ref=ox_sc_act_title_1?smid=A29FSO3K7U2K6X&psc=1",
-      "details": "Kamrui Pinova P2 Intel Core 3 304 AI Mini Desktop $339.99",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "5437c19a8f5c6c6f",
-      "title": "Acemagic K1 AMD Ryzen 5 7430U Mini Desktop (16GB/1TB) $390.98",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B0H146Q3JZ/ref=ox_sc_act_title_1?smid=A24ILIRXDELLZY&th=1",
-      "details": "Acemagic K1 AMD Ryzen 5 7430U Mini Desktop (16GB/1TB) $390.98",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "0d2b24587d28db79",
-      "title": "Tecknet USB-C Rechargeable 2.4GHz Wireless Mouse with Built-in Mouse Jiggler $6.99",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B0GSV884QC/ref=ox_sc_act_title_1?smid=A34CHH8D7LU6R3&psc=1",
-      "details": "Tecknet USB-C Rechargeable 2.4GHz Wireless Mouse with Built-in Mouse Jiggler $6.99",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "17488a00912ee82e",
-      "title": "Dspark G69H 4000A Peak Car Jump Starter 88.8Wh Portable Charger $37.99",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B0F1NJ5CPX/ref=ox_sc_act_title_1?smid=A2B1R36SF8N9Q7&psc=1",
-      "details": "Dspark G69H 4000A Peak Car Jump Starter 88.8Wh Portable Charger $37.99",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "fcb25d9b95a51593",
-      "title": "Dockers Men's Easedale Business Casual Lace-Up Oxford Shoes $24.98",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B0D7MY1FVZ/ref=ox_sc_act_image_1?smid=ATVPDKIKX0DER&th=1&psc=1",
-      "details": "Dockers Men's Easedale Business Casual Lace-Up Oxford Shoes $24.98",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "5f03d8daea001a38",
-      "title": "Desloc B200 Keyless Fingerprint Smart Front Door Lock & Handle Set $67.99",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B0DF7G4676/ref=ox_sc_act_title_1?smid=AJK8T37VUU9KO&th=1",
-      "details": "Desloc B200 Keyless Fingerprint Smart Front Door Lock & Handle Set $67.99",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "8c90810798d89e72",
-      "title": "Vkania Solar Christmas Tree Stake Lights (2-Pack) $12.49",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B0HJQLQ1P1/ref=ox_sc_act_title_1?smid=ADTHI0Q9HKF6T&psc=1",
-      "details": "Vkania Solar Christmas Tree Stake Lights (2-Pack) $12.49",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "38b617c6a303b6eb",
-      "title": "Vktmuhd Wireless Lavalier Mini Microphone Kit (2x Transmitters, Charging Case & Accessories) $13.99",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B0HG98KFRN/ref=ox_sc_act_title_1?smid=AMZ323PYQU2GN&psc=1",
-      "details": "Vktmuhd Wireless Lavalier Mini Microphone Kit (2x Transmitters, Charging Case & Accessories) $13.99",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "73ae43f5d387fde1",
-      "title": "Novoo 12-in-1 Multiport USB-C Docking Station $25.19",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B09BQZBGN6/ref=ox_sc_act_image_1?smid=A5U8HA910EU42&th=1",
-      "details": "Novoo 12-in-1 Multiport USB-C Docking Station $25.19",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "1253d3169566f850",
-      "title": "Daybetter 200' 100 LED RGB Permanent Christmas Lights $62.99",
-      "source": "TechBargains",
-      "url": "https://www.walmart.com/ip/seort/16851371535",
-      "details": "Daybetter 200' 100 LED RGB Permanent Christmas Lights $62.99",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "02208c3212f885fb",
-      "title": "Spray 'n Wash 22oz Laundry Pre-Treat Stain Remover Spray (6-Count) $8.64",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B06Y3BKFFZ/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&psc=1",
-      "details": "Spray 'n Wash 22oz Laundry Pre-Treat Stain Remover Spray (6-Count) $8.64",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "e296a67aa7665e40",
-      "title": "Gegosen 10\" Rain Shower Head with Built-in Shower Filter, Detachable Hand Shower $24.99",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B0GYDPL9CJ/ref=ox_sc_act_title_1?smid=A2OKIIISPC6XKE&psc=1",
-      "details": "Gegosen 10\" Rain Shower Head with Built-in Shower Filter, Detachable Hand Shower $24.99",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "b78530ccaabc9333",
-      "title": "Behome 2-in-1 6-Mode Portable Steamer for Clothes $14.99",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B0GWHZ15T1/ref=ox_sc_act_image_1?smid=A2CP9TC6HWKVYZ&psc=1",
-      "details": "Behome 2-in-1 6-Mode Portable Steamer for Clothes $14.99",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "9a9f84fbf43023e6",
-      "title": "Nongshim Premium Shin Ramyun Black 2.64oz Instant Ramen Noodle Cup (6-Pack) $9.98",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B00BEIKRBY/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&psc=1",
-      "details": "Nongshim Premium Shin Ramyun Black 2.64oz Instant Ramen Noodle Cup (6-Pack) $9.98",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "f323328a9d1f0038",
-      "title": "Orico 8-in-1 45W GaN Power Strip with Innovative Tilted USB Ports $13.19",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B0GKMRQF2J/ref=ox_sc_act_image_1?smid=A35OJH2PPOPPFG&th=1",
-      "details": "Orico 8-in-1 45W GaN Power Strip with Innovative Tilted USB Ports $13.19",
-      "status": "needs_official_retailer_price_pair"
-    },
-    {
-      "id": "730c1b42ef2d87e1",
-      "title": "Estefanlo 4-in-1 12-Suction Modes Smart Electric Cupping Therapy Massager Set $17.99",
-      "source": "TechBargains",
-      "url": "https://www.amazon.com/gp/product/B0HL7TZY2T/ref=ox_sc_act_title_1?smid=A1C5XE9RNCQP1S&th=1",
-      "details": "Estefanlo 4-in-1 12-Suction Modes Smart Electric Cupping Therapy Massager Set $17.99",
       "status": "needs_official_retailer_price_pair"
     },
     {
